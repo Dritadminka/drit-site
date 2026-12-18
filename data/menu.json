@@ -1,0 +1,1948 @@
+[
+  {
+    "title": "Смартфони та телефони",
+    "icon": "fi-rr-mobile-notch",
+    "columns": [
+      [
+        {
+          "title": "Смартфони Apple",
+          "more": true,
+          "items": [
+            {
+              "t": "Apple iPhone 18 Pro Max",
+              "href": "phones.html"
+            },
+            {
+              "t": "Apple iPhone 18 Pro",
+              "href": "phones.html"
+            },
+            {
+              "t": "Apple iPhone 17 Pro Max",
+              "href": "phones.html"
+            },
+            {
+              "t": "Apple iPhone 17 Pro",
+              "href": "phones.html"
+            },
+            {
+              "t": "Apple iPhone Air",
+              "href": "phones.html"
+            },
+            {
+              "t": "Apple iPhone 17",
+              "href": "phones.html"
+            },
+            {
+              "t": "Apple iPhone 16",
+              "href": "phones.html"
+            },
+            {
+              "t": "Apple iPhone 15",
+              "href": "phones.html"
+            }
+          ],
+          "href": "phones.html"
+        },
+        {
+          "title": "Смартфони Samsung",
+          "more": true,
+          "items": [
+            {
+              "t": "Samsung Galaxy Fold 8 Ultra",
+              "href": "phones.html"
+            },
+            {
+              "t": "Samsung Galaxy Fold 8",
+              "href": "phones.html"
+            },
+            {
+              "t": "Samsung Galaxy Flip 8",
+              "href": "phones.html"
+            },
+            {
+              "t": "Samsung Galaxy S26 Ultra",
+              "href": "phones.html"
+            },
+            {
+              "t": "Samsung Galaxy S26+",
+              "href": "phones.html"
+            },
+            {
+              "t": "Samsung Galaxy S26",
+              "href": "phones.html"
+            },
+            {
+              "t": "Samsung Galaxy S26 FE",
+              "href": "phones.html"
+            },
+            {
+              "t": "Samsung Galaxy S25 FE",
+              "href": "phones.html"
+            },
+            {
+              "t": "Samsung Galaxy A57",
+              "href": "phones.html"
+            },
+            {
+              "t": "Samsung Galaxy A37",
+              "href": "phones.html"
+            }
+          ],
+          "href": "phones.html"
+        }
+      ],
+      [
+        {
+          "title": "Смартфони Xiaomi",
+          "more": true,
+          "items": [
+            {
+              "t": "Xiaomi 17 Ultra",
+              "href": "phones.html"
+            },
+            {
+              "t": "Xiaomi 17T Pro",
+              "href": "phones.html"
+            },
+            {
+              "t": "Xiaomi 17T",
+              "href": "phones.html"
+            },
+            {
+              "t": "Xiaomi Redmi A7 Pro",
+              "href": "phones.html"
+            },
+            {
+              "t": "Xiaomi Redmi 17",
+              "href": "phones.html"
+            },
+            {
+              "t": "Xiaomi Redmi Note 17",
+              "href": "phones.html"
+            },
+            {
+              "t": "Xiaomi Redmi Note 17 5G",
+              "href": "phones.html"
+            },
+            {
+              "t": "Xiaomi Redmi Note 17 Pro 5G",
+              "href": "phones.html"
+            },
+            {
+              "t": "Xiaomi Redmi Note 17 Pro Max 5G",
+              "href": "phones.html"
+            }
+          ],
+          "href": "phones.html"
+        },
+        {
+          "title": "Смартфони Motorola",
+          "href": "phones.html"
+        },
+        {
+          "title": "Смартфони OPPO",
+          "href": "phones.html"
+        },
+        {
+          "title": "Мобільні телефони"
+        },
+        {
+          "title": "Телефони для дому та офісу"
+        },
+        {
+          "title": "Стартові пакети"
+        }
+      ],
+      [
+        {
+          "title": "Аксесуари для смартфонів",
+          "more": true,
+          "items": [
+            {
+              "t": "Чохли для смартфонів",
+              "href": "#"
+            },
+            {
+              "t": "Захисні плівки та скло",
+              "href": "#"
+            },
+            {
+              "t": "Навушники",
+              "href": "#"
+            },
+            {
+              "t": "Зарядні пристрої для смартфонів",
+              "href": "#"
+            },
+            {
+              "t": "Кабелі та перехідники",
+              "href": "#"
+            },
+            {
+              "t": "Тримачі",
+              "href": "#"
+            },
+            {
+              "t": "Мобільні батареї",
+              "href": "#"
+            }
+          ]
+        }
+      ]
+    ],
+    "href": "phones.html"
+  },
+  {
+    "title": "Ноутбуки та ПК",
+    "icon": "fi-rr-laptop",
+    "href": "laptops.html",
+    "columns": [
+      [
+        {
+          "title": "Ноутбуки",
+          "href": "laptops.html",
+          "more": true,
+          "items": [
+            {
+              "t": "Усі ноутбуки",
+              "href": "laptops.html"
+            },
+            {
+              "t": "Ігрові ноутбуки",
+              "href": "laptops.html"
+            },
+            {
+              "t": "Ноутбуки для роботи та навчання",
+              "href": "laptops.html"
+            },
+            {
+              "t": "Ультрабуки",
+              "href": "laptops.html"
+            },
+            {
+              "t": "Apple MacBook",
+              "href": "laptops.html"
+            },
+            {
+              "t": "Ноутбуки Lenovo",
+              "href": "laptops.html"
+            },
+            {
+              "t": "Ноутбуки ASUS",
+              "href": "laptops.html"
+            },
+            {
+              "t": "Ноутбуки Acer",
+              "href": "laptops.html"
+            },
+            {
+              "t": "Ноутбуки HP",
+              "href": "laptops.html"
+            }
+          ]
+        },
+        {
+          "title": "Планшети",
+          "more": true,
+          "items": [
+            {
+              "t": "Apple iPad",
+              "href": "#"
+            },
+            {
+              "t": "Samsung Galaxy Tab",
+              "href": "#"
+            },
+            {
+              "t": "Xiaomi Pad",
+              "href": "#"
+            },
+            {
+              "t": "Lenovo Tab",
+              "href": "#"
+            },
+            {
+              "t": "Планшети для малювання",
+              "href": "#"
+            },
+            {
+              "t": "Електронні книги",
+              "href": "#"
+            },
+            {
+              "t": "Чохли для планшетів",
+              "href": "#"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "title": "Комп'ютери",
+          "more": true,
+          "items": [
+            {
+              "t": "Системні блоки",
+              "href": "#"
+            },
+            {
+              "t": "Моноблоки",
+              "href": "#"
+            },
+            {
+              "t": "Міні-ПК",
+              "href": "#"
+            },
+            {
+              "t": "Ігрові комп'ютери",
+              "href": "#"
+            },
+            {
+              "t": "Apple Mac mini та iMac",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "Монітори"
+        },
+        {
+          "title": "Клавіатури та миші"
+        },
+        {
+          "title": "Принтери та БФП"
+        },
+        {
+          "title": "Мережеве обладнання"
+        },
+        {
+          "title": "Накопичувачі та пам'ять"
+        },
+        {
+          "title": "Комплектуючі"
+        }
+      ],
+      [
+        {
+          "title": "Аксесуари для ноутбуків",
+          "more": true,
+          "items": [
+            {
+              "t": "Сумки та рюкзаки",
+              "href": "#"
+            },
+            {
+              "t": "Комп'ютерні миші",
+              "href": "#"
+            },
+            {
+              "t": "Клавіатури",
+              "href": "#"
+            },
+            {
+              "t": "Док-станції та хаби",
+              "href": "#"
+            },
+            {
+              "t": "Підставки з охолодженням",
+              "href": "#"
+            },
+            {
+              "t": "Зарядні пристрої",
+              "href": "#"
+            },
+            {
+              "t": "Веб-камери",
+              "href": "#"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "title": "Техніка для кухні",
+    "icon": "fi-rr-blender",
+    "columns": [
+      [
+        {
+          "title": "Велика кухонна техніка",
+          "more": true,
+          "items": [
+            {
+              "t": "Холодильники",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Морозильні камери",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Духові шафи",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Варильні поверхні",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Електричні плити",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Витяжки",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Посудомийні машини",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Вбудована техніка",
+              "href": "kitchen.html"
+            }
+          ],
+          "href": "kitchen.html"
+        },
+        {
+          "title": "Мікрохвильові печі",
+          "more": true,
+          "items": [
+            {
+              "t": "Соло",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "З грилем",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "З конвекцією",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Вбудовані",
+              "href": "kitchen.html"
+            }
+          ],
+          "href": "kitchen.html"
+        }
+      ],
+      [
+        {
+          "title": "Дрібна кухонна техніка",
+          "more": true,
+          "items": [
+            {
+              "t": "Блендери",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Міксери",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Кухонні комбайни",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "М'ясорубки",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Тостери",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Аерогрилі",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Мультиварки",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Соковитискачі",
+              "href": "kitchen.html"
+            }
+          ],
+          "href": "kitchen.html"
+        },
+        {
+          "title": "Хлібопічки",
+          "href": "kitchen.html"
+        },
+        {
+          "title": "Йогуртниці",
+          "href": "kitchen.html"
+        },
+        {
+          "title": "Кухонні ваги",
+          "href": "kitchen.html"
+        },
+        {
+          "title": "Електрогрилі",
+          "href": "kitchen.html"
+        },
+        {
+          "title": "Сендвічниці",
+          "href": "kitchen.html"
+        }
+      ],
+      [
+        {
+          "title": "Кава та чай",
+          "more": true,
+          "items": [
+            {
+              "t": "Кавомашини",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Капсульні кавоварки",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Крапельні кавоварки",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Кавомолки",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Електрочайники",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Термопоти",
+              "href": "kitchen.html"
+            }
+          ],
+          "href": "kitchen.html"
+        },
+        {
+          "title": "Аксесуари для кухні",
+          "more": true,
+          "items": [
+            {
+              "t": "Фільтри для води",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Фільтри для витяжок",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Засоби для чищення кавомашин",
+              "href": "kitchen.html"
+            },
+            {
+              "t": "Кухонні термометри",
+              "href": "kitchen.html"
+            }
+          ],
+          "href": "kitchen.html"
+        }
+      ]
+    ],
+    "href": "kitchen.html"
+  },
+  {
+    "title": "Техніка для дому",
+    "icon": "fi-rr-washer",
+    "columns": [
+      [
+        {
+          "title": "Прання та сушіння",
+          "more": true,
+          "items": [
+            {
+              "t": "Пральні машини",
+              "href": "household.html"
+            },
+            {
+              "t": "Прально-сушильні машини",
+              "href": "household.html"
+            },
+            {
+              "t": "Сушильні машини",
+              "href": "household.html"
+            },
+            {
+              "t": "Сушарки для білизни",
+              "href": "household.html"
+            },
+            {
+              "t": "Прасувальні системи",
+              "href": "household.html"
+            }
+          ],
+          "href": "household.html"
+        },
+        {
+          "title": "Кліматична техніка",
+          "more": true,
+          "items": [
+            {
+              "t": "Кондиціонери",
+              "href": "household.html"
+            },
+            {
+              "t": "Обігрівачі",
+              "href": "household.html"
+            },
+            {
+              "t": "Вентилятори",
+              "href": "household.html"
+            },
+            {
+              "t": "Зволожувачі повітря",
+              "href": "household.html"
+            },
+            {
+              "t": "Очищувачі повітря",
+              "href": "household.html"
+            },
+            {
+              "t": "Осушувачі повітря",
+              "href": "household.html"
+            },
+            {
+              "t": "Бойлери та водонагрівачі",
+              "href": "household.html"
+            }
+          ],
+          "href": "household.html"
+        }
+      ],
+      [
+        {
+          "title": "Прибирання",
+          "more": true,
+          "items": [
+            {
+              "t": "Пилососи",
+              "href": "household.html"
+            },
+            {
+              "t": "Роботи-пилососи",
+              "href": "household.html"
+            },
+            {
+              "t": "Ручні пилососи",
+              "href": "household.html"
+            },
+            {
+              "t": "Мийні пилососи",
+              "href": "household.html"
+            },
+            {
+              "t": "Парогенератори",
+              "href": "household.html"
+            },
+            {
+              "t": "Праски",
+              "href": "household.html"
+            }
+          ],
+          "href": "household.html"
+        },
+        {
+          "title": "Швейні машини",
+          "href": "household.html"
+        },
+        {
+          "title": "Інструменти",
+          "href": "household.html"
+        },
+        {
+          "title": "Освітлення",
+          "href": "household.html"
+        },
+        {
+          "title": "Лічильники та реле напруги",
+          "href": "household.html"
+        }
+      ],
+      [
+        {
+          "title": "Розумний дім",
+          "more": true,
+          "items": [
+            {
+              "t": "Розумні лампи",
+              "href": "household.html"
+            },
+            {
+              "t": "Розумні розетки",
+              "href": "household.html"
+            },
+            {
+              "t": "Датчики руху та протікання",
+              "href": "household.html"
+            },
+            {
+              "t": "Камери відеоспостереження",
+              "href": "household.html"
+            },
+            {
+              "t": "Розумні дверні дзвінки",
+              "href": "household.html"
+            },
+            {
+              "t": "Розумні замки",
+              "href": "household.html"
+            },
+            {
+              "t": "Центри керування",
+              "href": "household.html"
+            }
+          ],
+          "href": "household.html"
+        }
+      ]
+    ],
+    "href": "household.html"
+  },
+  {
+    "title": "Телевізори та мультимедіа",
+    "icon": "fi-rr-tv-retro",
+    "columns": [
+      [
+        {
+          "title": "Телевізори",
+          "more": true,
+          "items": [
+            {
+              "t": "Телевізори OLED",
+              "href": "tv.html"
+            },
+            {
+              "t": "Телевізори QLED",
+              "href": "tv.html"
+            },
+            {
+              "t": "Телевізори Mini LED",
+              "href": "tv.html"
+            },
+            {
+              "t": "Телевізори 4K",
+              "href": "tv.html"
+            },
+            {
+              "t": "Телевізори 8K",
+              "href": "tv.html"
+            },
+            {
+              "t": "Телевізори Samsung",
+              "href": "tv.html"
+            },
+            {
+              "t": "Телевізори LG",
+              "href": "tv.html"
+            },
+            {
+              "t": "Телевізори Sony",
+              "href": "tv.html"
+            }
+          ],
+          "href": "tv.html"
+        },
+        {
+          "title": "Кіно вдома",
+          "more": true,
+          "items": [
+            {
+              "t": "Саундбари",
+              "href": "tv.html"
+            },
+            {
+              "t": "Домашні кінотеатри",
+              "href": "tv.html"
+            },
+            {
+              "t": "AV-ресивери",
+              "href": "tv.html"
+            },
+            {
+              "t": "Сабвуфери",
+              "href": "tv.html"
+            },
+            {
+              "t": "Колонки для телевізора",
+              "href": "tv.html"
+            }
+          ],
+          "href": "tv.html"
+        }
+      ],
+      [
+        {
+          "title": "Монітори",
+          "more": true,
+          "items": [
+            {
+              "t": "Ігрові монітори",
+              "href": "tv.html"
+            },
+            {
+              "t": "Монітори для роботи",
+              "href": "tv.html"
+            },
+            {
+              "t": "Монітори 4K",
+              "href": "tv.html"
+            },
+            {
+              "t": "Вигнуті монітори",
+              "href": "tv.html"
+            },
+            {
+              "t": "Портативні монітори",
+              "href": "tv.html"
+            },
+            {
+              "t": "Монітори для дизайнерів",
+              "href": "tv.html"
+            }
+          ],
+          "href": "tv.html"
+        },
+        {
+          "title": "Проєктори",
+          "href": "tv.html"
+        },
+        {
+          "title": "Екрани для проєкторів",
+          "href": "tv.html"
+        },
+        {
+          "title": "Медіаплеєри та ТВ-приставки",
+          "href": "tv.html"
+        },
+        {
+          "title": "Антени та тюнери",
+          "href": "tv.html"
+        },
+        {
+          "title": "Телевізійні підписки",
+          "href": "tv.html"
+        }
+      ],
+      [
+        {
+          "title": "Аксесуари для телевізорів",
+          "more": true,
+          "items": [
+            {
+              "t": "Кронштейни та стійки",
+              "href": "tv.html"
+            },
+            {
+              "t": "HDMI-кабелі",
+              "href": "tv.html"
+            },
+            {
+              "t": "Пульти дистанційного керування",
+              "href": "tv.html"
+            },
+            {
+              "t": "Підставки",
+              "href": "tv.html"
+            },
+            {
+              "t": "Мережеві фільтри",
+              "href": "tv.html"
+            },
+            {
+              "t": "Набори для чищення",
+              "href": "tv.html"
+            }
+          ],
+          "href": "tv.html"
+        }
+      ]
+    ],
+    "href": "tv.html"
+  },
+  {
+    "title": "Аудіо, фото та відео",
+    "icon": "fi-rr-headphones",
+    "columns": [
+      [
+        {
+          "title": "Навушники та гарнітури",
+          "more": true,
+          "items": [
+            {
+              "t": "Бездротові навушники",
+              "href": "audio.html"
+            },
+            {
+              "t": "TWS-навушники",
+              "href": "audio.html"
+            },
+            {
+              "t": "Накладні навушники",
+              "href": "audio.html"
+            },
+            {
+              "t": "Ігрові гарнітури",
+              "href": "audio.html"
+            },
+            {
+              "t": "Спортивні навушники",
+              "href": "audio.html"
+            },
+            {
+              "t": "Студійні навушники",
+              "href": "audio.html"
+            },
+            {
+              "t": "Apple AirPods",
+              "href": "audio.html"
+            },
+            {
+              "t": "Навушники JBL",
+              "href": "audio.html"
+            }
+          ],
+          "href": "audio.html"
+        },
+        {
+          "title": "Акустика",
+          "more": true,
+          "items": [
+            {
+              "t": "Портативні колонки",
+              "href": "audio.html"
+            },
+            {
+              "t": "Bluetooth-колонки",
+              "href": "audio.html"
+            },
+            {
+              "t": "Домашня акустика",
+              "href": "audio.html"
+            },
+            {
+              "t": "Мікрофони",
+              "href": "audio.html"
+            },
+            {
+              "t": "Радіоприймачі",
+              "href": "audio.html"
+            }
+          ],
+          "href": "audio.html"
+        }
+      ],
+      [
+        {
+          "title": "Фотоапарати",
+          "more": true,
+          "items": [
+            {
+              "t": "Дзеркальні фотоапарати",
+              "href": "audio.html"
+            },
+            {
+              "t": "Бездзеркальні фотоапарати",
+              "href": "audio.html"
+            },
+            {
+              "t": "Компактні фотоапарати",
+              "href": "audio.html"
+            },
+            {
+              "t": "Фотоапарати миттєвого друку",
+              "href": "audio.html"
+            },
+            {
+              "t": "Екшн-камери",
+              "href": "audio.html"
+            },
+            {
+              "t": "Дрони",
+              "href": "audio.html"
+            }
+          ],
+          "href": "audio.html"
+        },
+        {
+          "title": "Відеокамери",
+          "href": "audio.html"
+        },
+        {
+          "title": "Об'єктиви",
+          "href": "audio.html"
+        },
+        {
+          "title": "Штативи та стабілізатори",
+          "href": "audio.html"
+        },
+        {
+          "title": "Карти пам'яті",
+          "href": "audio.html"
+        },
+        {
+          "title": "Фотопринтери",
+          "href": "audio.html"
+        }
+      ],
+      [
+        {
+          "title": "Аксесуари для зйомки",
+          "more": true,
+          "items": [
+            {
+              "t": "Сумки та рюкзаки для камер",
+              "href": "audio.html"
+            },
+            {
+              "t": "Акумулятори",
+              "href": "audio.html"
+            },
+            {
+              "t": "Зарядні пристрої",
+              "href": "audio.html"
+            },
+            {
+              "t": "Світло для зйомки",
+              "href": "audio.html"
+            },
+            {
+              "t": "Моноподи та селфі-палиці",
+              "href": "audio.html"
+            },
+            {
+              "t": "Фільтри для об'єктивів",
+              "href": "audio.html"
+            }
+          ],
+          "href": "audio.html"
+        }
+      ]
+    ],
+    "href": "audio.html"
+  },
+  {
+    "title": "Смарт-годинники та гаджети",
+    "icon": "fi-rr-watch-smart",
+    "columns": [
+      [
+        {
+          "title": "Смарт-годинники",
+          "more": true,
+          "items": [
+            {
+              "t": "Apple Watch",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Samsung Galaxy Watch",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Xiaomi Watch",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Garmin",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Huawei Watch",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Дитячі смарт-годинники",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Фітнес-браслети",
+              "href": "gadgets.html"
+            }
+          ],
+          "href": "gadgets.html"
+        },
+        {
+          "title": "Гаджети",
+          "more": true,
+          "items": [
+            {
+              "t": "Трекери та GPS-мітки",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Розумні окуляри",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "VR-гарнітури",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Електронні книги",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Диктофони",
+              "href": "gadgets.html"
+            }
+          ],
+          "href": "gadgets.html"
+        }
+      ],
+      [
+        {
+          "title": "Аксесуари для годинників",
+          "more": true,
+          "items": [
+            {
+              "t": "Ремінці",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Захисні плівки",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Зарядні станції",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Чохли та бампери",
+              "href": "gadgets.html"
+            }
+          ],
+          "href": "gadgets.html"
+        },
+        {
+          "title": "Розумні ваги",
+          "href": "gadgets.html"
+        },
+        {
+          "title": "Тонометри та пульсоксиметри",
+          "href": "gadgets.html"
+        },
+        {
+          "title": "Дитячі гаджети",
+          "href": "gadgets.html"
+        },
+        {
+          "title": "Подарункові набори",
+          "href": "gadgets.html"
+        }
+      ],
+      [
+        {
+          "title": "Зарядка та живлення",
+          "more": true,
+          "items": [
+            {
+              "t": "Павербанки",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Бездротові зарядні пристрої",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Кабелі",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Мережеві адаптери",
+              "href": "gadgets.html"
+            },
+            {
+              "t": "Автомобільні зарядні пристрої",
+              "href": "gadgets.html"
+            }
+          ],
+          "href": "gadgets.html"
+        }
+      ]
+    ],
+    "href": "gadgets.html"
+  },
+  {
+    "title": "Ігрові консолі та геймінг",
+    "icon": "fi-rr-gamepad",
+    "columns": [
+      [
+        {
+          "title": "Ігрові консолі",
+          "more": true,
+          "items": [
+            {
+              "t": "PlayStation 5",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Xbox Series",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Nintendo Switch",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Steam Deck та портативні консолі",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Ретро-консолі",
+              "href": "gaming.html"
+            },
+            {
+              "t": "VR-гарнітури",
+              "href": "gaming.html"
+            }
+          ],
+          "href": "gaming.html"
+        },
+        {
+          "title": "Ігри та підписки",
+          "more": true,
+          "items": [
+            {
+              "t": "Ігри для PlayStation",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Ігри для Xbox",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Ігри для Nintendo",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Підписки та поповнення",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Подарункові карти",
+              "href": "gaming.html"
+            }
+          ],
+          "href": "gaming.html"
+        }
+      ],
+      [
+        {
+          "title": "Геймерська периферія",
+          "more": true,
+          "items": [
+            {
+              "t": "Ігрові миші",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Ігрові клавіатури",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Геймпади",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Ігрові гарнітури",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Ігрові килимки",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Керма та джойстики",
+              "href": "gaming.html"
+            }
+          ],
+          "href": "gaming.html"
+        },
+        {
+          "title": "Ігрові крісла",
+          "href": "gaming.html"
+        },
+        {
+          "title": "Ігрові столи",
+          "href": "gaming.html"
+        },
+        {
+          "title": "Обладнання для стрімінгу",
+          "href": "gaming.html"
+        },
+        {
+          "title": "Ігрові ноутбуки",
+          "href": "gaming.html"
+        },
+        {
+          "title": "Ігрові комп'ютери",
+          "href": "gaming.html"
+        }
+      ],
+      [
+        {
+          "title": "Аксесуари для консолей",
+          "more": true,
+          "items": [
+            {
+              "t": "Док-станції",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Зарядні станції для геймпадів",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Чохли та кейси",
+              "href": "gaming.html"
+            },
+            {
+              "t": "Накопичувачі для консолей",
+              "href": "gaming.html"
+            },
+            {
+              "t": "HDMI-кабелі",
+              "href": "gaming.html"
+            }
+          ],
+          "href": "gaming.html"
+        }
+      ]
+    ],
+    "href": "gaming.html"
+  },
+  {
+    "title": "Енергозабезпечення",
+    "icon": "fi-rr-battery-bolt",
+    "columns": [
+      [
+        {
+          "title": "Зарядні станції",
+          "more": true,
+          "items": [
+            {
+              "t": "EcoFlow",
+              "href": "energy.html"
+            },
+            {
+              "t": "Bluetti",
+              "href": "energy.html"
+            },
+            {
+              "t": "Jackery",
+              "href": "energy.html"
+            },
+            {
+              "t": "Anker",
+              "href": "energy.html"
+            },
+            {
+              "t": "Станції до 500 Вт",
+              "href": "energy.html"
+            },
+            {
+              "t": "Станції 500–1500 Вт",
+              "href": "energy.html"
+            },
+            {
+              "t": "Станції від 1500 Вт",
+              "href": "energy.html"
+            }
+          ],
+          "href": "energy.html"
+        },
+        {
+          "title": "Генератори",
+          "more": true,
+          "items": [
+            {
+              "t": "Бензинові генератори",
+              "href": "energy.html"
+            },
+            {
+              "t": "Інверторні генератори",
+              "href": "energy.html"
+            },
+            {
+              "t": "Дизельні генератори",
+              "href": "energy.html"
+            },
+            {
+              "t": "Газові генератори",
+              "href": "energy.html"
+            }
+          ],
+          "href": "energy.html"
+        }
+      ],
+      [
+        {
+          "title": "Сонячні панелі",
+          "more": true,
+          "items": [
+            {
+              "t": "Портативні панелі",
+              "href": "energy.html"
+            },
+            {
+              "t": "Складні панелі",
+              "href": "energy.html"
+            },
+            {
+              "t": "Гнучкі панелі",
+              "href": "energy.html"
+            },
+            {
+              "t": "Контролери заряду",
+              "href": "energy.html"
+            }
+          ],
+          "href": "energy.html"
+        },
+        {
+          "title": "Інвертори",
+          "href": "energy.html"
+        },
+        {
+          "title": "Акумулятори",
+          "href": "energy.html"
+        },
+        {
+          "title": "Стабілізатори напруги",
+          "href": "energy.html"
+        },
+        {
+          "title": "Джерела безперебійного живлення",
+          "href": "energy.html"
+        },
+        {
+          "title": "Подовжувачі та мережеві фільтри",
+          "href": "energy.html"
+        }
+      ],
+      [
+        {
+          "title": "Павербанки",
+          "more": true,
+          "items": [
+            {
+              "t": "До 10 000 мА·год",
+              "href": "energy.html"
+            },
+            {
+              "t": "10 000–20 000 мА·год",
+              "href": "energy.html"
+            },
+            {
+              "t": "Від 20 000 мА·год",
+              "href": "energy.html"
+            },
+            {
+              "t": "З бездротовою зарядкою",
+              "href": "energy.html"
+            },
+            {
+              "t": "Для ноутбуків",
+              "href": "energy.html"
+            },
+            {
+              "t": "Батарейки та акумулятори AA/AAA",
+              "href": "energy.html"
+            },
+            {
+              "t": "Ліхтарі",
+              "href": "energy.html"
+            }
+          ],
+          "href": "energy.html"
+        }
+      ]
+    ],
+    "href": "energy.html"
+  },
+  {
+    "title": "Краса, здоров'я та спорт",
+    "icon": "fi-rr-dumbbell-horizontal",
+    "columns": [
+      [
+        {
+          "title": "Догляд за волоссям",
+          "more": true,
+          "items": [
+            {
+              "t": "Фени",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Випрямлячі для волосся",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Мультистайлери",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Плойки",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Машинки для стрижки",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Тримери",
+              "href": "beauty.html"
+            }
+          ],
+          "href": "beauty.html"
+        },
+        {
+          "title": "Догляд за обличчям і тілом",
+          "more": true,
+          "items": [
+            {
+              "t": "Електробритви",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Епілятори",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Масажери",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Ультразвукові щітки для обличчя",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Іригатори",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Електричні зубні щітки",
+              "href": "beauty.html"
+            }
+          ],
+          "href": "beauty.html"
+        }
+      ],
+      [
+        {
+          "title": "Здоров'я",
+          "more": true,
+          "items": [
+            {
+              "t": "Тонометри",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Термометри",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Інгалятори",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Підлогові ваги",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Пульсоксиметри",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Масажні крісла",
+              "href": "beauty.html"
+            }
+          ],
+          "href": "beauty.html"
+        },
+        {
+          "title": "Тренажери",
+          "href": "beauty.html"
+        },
+        {
+          "title": "Велосипеди",
+          "href": "beauty.html"
+        },
+        {
+          "title": "Електросамокати та гіроборди",
+          "href": "beauty.html"
+        },
+        {
+          "title": "Туризм і кемпінг",
+          "href": "beauty.html"
+        },
+        {
+          "title": "Спортивне харчування",
+          "href": "beauty.html"
+        }
+      ],
+      [
+        {
+          "title": "Фітнес-аксесуари",
+          "more": true,
+          "items": [
+            {
+              "t": "Гантелі та гирі",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Килимки для йоги",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Скакалки",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Фітнес-гумки",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Пляшки для води",
+              "href": "beauty.html"
+            },
+            {
+              "t": "Рюкзаки та сумки",
+              "href": "beauty.html"
+            }
+          ],
+          "href": "beauty.html"
+        }
+      ]
+    ],
+    "href": "beauty.html"
+  },
+  {
+    "title": "Посуд та товари для дому",
+    "icon": "fi-rr-couch",
+    "columns": [
+      [
+        {
+          "title": "Посуд",
+          "more": true,
+          "items": [
+            {
+              "t": "Каструлі",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Сковорідки",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Набори посуду",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Ножі",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Тарілки",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Чашки та склянки",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Столові прибори",
+              "href": "dishes.html"
+            }
+          ],
+          "href": "dishes.html"
+        },
+        {
+          "title": "Приготування та зберігання",
+          "more": true,
+          "items": [
+            {
+              "t": "Форми для випікання",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Обробні дошки",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Термоси",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Термокружки",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Харчові контейнери",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Пляшки",
+              "href": "dishes.html"
+            }
+          ],
+          "href": "dishes.html"
+        }
+      ],
+      [
+        {
+          "title": "Текстиль",
+          "more": true,
+          "items": [
+            {
+              "t": "Постільна білизна",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Подушки",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Ковдри",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Матраци",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Рушники",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Штори",
+              "href": "dishes.html"
+            }
+          ],
+          "href": "dishes.html"
+        },
+        {
+          "title": "Меблі",
+          "href": "dishes.html"
+        },
+        {
+          "title": "Освітлення",
+          "href": "dishes.html"
+        },
+        {
+          "title": "Декор",
+          "href": "dishes.html"
+        },
+        {
+          "title": "Органайзери",
+          "href": "dishes.html"
+        },
+        {
+          "title": "Системи зберігання",
+          "href": "dishes.html"
+        }
+      ],
+      [
+        {
+          "title": "Товари для дому",
+          "more": true,
+          "items": [
+            {
+              "t": "Господарські товари",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Сушарки для білизни",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Прасувальні дошки",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Кошики для білизни",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Килимки",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Дзеркала",
+              "href": "dishes.html"
+            },
+            {
+              "t": "Настінні годинники",
+              "href": "dishes.html"
+            }
+          ],
+          "href": "dishes.html"
+        }
+      ]
+    ],
+    "href": "dishes.html"
+  },
+  {
+    "title": "Побутова хімія",
+    "icon": "fi-rr-spray-can",
+    "columns": [
+      [
+        {
+          "title": "Прання",
+          "more": true,
+          "items": [
+            {
+              "t": "Пральні порошки",
+              "href": "chem.html"
+            },
+            {
+              "t": "Гелі для прання",
+              "href": "chem.html"
+            },
+            {
+              "t": "Капсули для прання",
+              "href": "chem.html"
+            },
+            {
+              "t": "Кондиціонери для білизни",
+              "href": "chem.html"
+            },
+            {
+              "t": "Відбілювачі",
+              "href": "chem.html"
+            },
+            {
+              "t": "Плямовивідники",
+              "href": "chem.html"
+            }
+          ],
+          "href": "chem.html"
+        },
+        {
+          "title": "Прибирання",
+          "more": true,
+          "items": [
+            {
+              "t": "Засоби для підлоги",
+              "href": "chem.html"
+            },
+            {
+              "t": "Засоби для скла",
+              "href": "chem.html"
+            },
+            {
+              "t": "Засоби для ванної",
+              "href": "chem.html"
+            },
+            {
+              "t": "Засоби для кухні",
+              "href": "chem.html"
+            },
+            {
+              "t": "Засоби для унітазу",
+              "href": "chem.html"
+            },
+            {
+              "t": "Антижир",
+              "href": "chem.html"
+            }
+          ],
+          "href": "chem.html"
+        }
+      ],
+      [
+        {
+          "title": "Миття посуду",
+          "more": true,
+          "items": [
+            {
+              "t": "Засоби для миття посуду",
+              "href": "chem.html"
+            },
+            {
+              "t": "Таблетки для посудомийних машин",
+              "href": "chem.html"
+            },
+            {
+              "t": "Сіль та ополіскувач",
+              "href": "chem.html"
+            },
+            {
+              "t": "Губки та серветки",
+              "href": "chem.html"
+            },
+            {
+              "t": "Господарські рукавички",
+              "href": "chem.html"
+            }
+          ],
+          "href": "chem.html"
+        },
+        {
+          "title": "Освіжувачі повітря",
+          "href": "chem.html"
+        },
+        {
+          "title": "Паперова продукція",
+          "href": "chem.html"
+        },
+        {
+          "title": "Засоби від комах",
+          "href": "chem.html"
+        },
+        {
+          "title": "Догляд за взуттям",
+          "href": "chem.html"
+        },
+        {
+          "title": "Господарські мішки",
+          "href": "chem.html"
+        }
+      ],
+      [
+        {
+          "title": "Особиста гігієна",
+          "more": true,
+          "items": [
+            {
+              "t": "Мило",
+              "href": "chem.html"
+            },
+            {
+              "t": "Гелі для душу",
+              "href": "chem.html"
+            },
+            {
+              "t": "Шампуні",
+              "href": "chem.html"
+            },
+            {
+              "t": "Зубні пасти",
+              "href": "chem.html"
+            },
+            {
+              "t": "Дезодоранти",
+              "href": "chem.html"
+            },
+            {
+              "t": "Підгузки",
+              "href": "chem.html"
+            },
+            {
+              "t": "Вологі серветки",
+              "href": "chem.html"
+            }
+          ],
+          "href": "chem.html"
+        }
+      ]
+    ],
+    "href": "chem.html"
+  }
+]

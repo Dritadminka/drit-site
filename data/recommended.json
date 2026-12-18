@@ -1,0 +1,50 @@
+[
+  {
+    "n": "Миша бездротова Logitech M185 Wir...",
+    "img": "logitech-m185",
+    "rating": "4.8/5",
+    "reviews": 12,
+    "price": 799,
+    "bonus": 55
+  },
+  {
+    "n": "Сумка для ноутбука Picard Noteboo...",
+    "img": "picard-bag",
+    "rating": "4.3/5",
+    "reviews": 26,
+    "price": 1899,
+    "bonus": 79
+  },
+  {
+    "n": "Бездротові навушники JBL T450BT...",
+    "img": "jbl-t450bt",
+    "rating": "4.7/5",
+    "reviews": 48,
+    "price": 1499,
+    "bonus": 79
+  },
+  {
+    "n": "Ігрова миша Logitech G502 Proteus...",
+    "img": "logitech-g502",
+    "rating": "4.9/5",
+    "reviews": 120,
+    "price": 3555,
+    "bonus": 99
+  },
+  {
+    "n": "Сумка для ноутбука Case Logic Huxt...",
+    "img": "case-logic-bag",
+    "rating": "4.4/5",
+    "reviews": 11,
+    "price": 1499,
+    "bonus": 65
+  },
+  {
+    "n": "Бездротові навушники Sony WH-CH...",
+    "img": "sony-wh-ch",
+    "rating": "4.1/5",
+    "reviews": 89,
+    "price": 4599,
+    "bonus": 107
+  }
+]

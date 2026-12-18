@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Смартфони\nта телефони",
+    "href": "phones.html",
+    "img": "img/categories/smartphones.png"
+  },
+  {
+    "title": "Ноутбуки\nта ПК",
+    "href": "laptops.html",
+    "img": "img/categories/laptops.png"
+  },
+  {
+    "title": "Техніка\nдля кухні",
+    "href": "kitchen.html",
+    "img": "img/categories/kitchen.png"
+  },
+  {
+    "title": "Техніка\nдля дому",
+    "href": "household.html",
+    "img": "img/categories/home.png"
+  },
+  {
+    "title": "Телевізори та\nмультимедіа",
+    "href": "tv.html",
+    "img": "img/categories/tv.png"
+  },
+  {
+    "title": "Аудіо, фото\nта відео",
+    "href": "audio.html",
+    "img": "img/categories/audio.png"
+  },
+  {
+    "title": "Смарт-\nгодинники та\nгаджети",
+    "href": "gadgets.html",
+    "img": "img/categories/watch.png"
+  },
+  {
+    "title": "Ігрові\nконсолі та\nгеймінг",
+    "href": "gaming.html",
+    "img": "img/categories/gaming.png"
+  },
+  {
+    "title": "Енерго-\nзабезпечення",
+    "href": "energy.html",
+    "img": "img/categories/power.png"
+  },
+  {
+    "title": "Краса,\nздоров'я\nта спорт",
+    "href": "beauty.html",
+    "img": "img/categories/sport.png"
+  },
+  {
+    "title": "Посуд\nта товари\nдля дому",
+    "href": "dishes.html",
+    "img": "img/categories/dishes.png"
+  },
+  {
+    "title": "Побутова хімія",
+    "href": "chem.html",
+    "img": "img/categories/chemistry.png"
+  }
+]

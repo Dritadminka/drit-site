@@ -1,0 +1,165 @@
+                                                                             
+                                                                      
+
+                                                                                                  
+                                                                                                
+                                                                               
+                                                                                            
+                                                                                      
+                                                                                              
+                                                                                                   
+                                                                                                      
+                                                                                        
+                                                                                                      
+                                                                                
+
+
+                                                                                       
+:where(html[data-bp~="ge1921"]) .container { max-width: 192rem; margin-inline: auto; }
+:where(html[data-bp~="ge1921"]) .mega__inner { max-width: 192rem; margin-inline: auto; }
+:where(html[data-bp~="ge1921"]) .app-banner {
+    max-width: 192rem; margin-inline: auto;
+    box-shadow: 0 0 0 100vmax #75d322; clip-path: inset(0 -100vmax); }
+
+                                 
+:where(html[data-bp~="desk"]) .search { flex: 1 1 0; width: auto; min-width: 18rem; max-width: 76.9rem; }
+
+                                
+:where(html[data-bp~="desk"][data-bp~="le1667"]) .topbar { left: 27.6rem; }
+:where(html[data-bp~="desk"][data-bp~="le1667"]) .logo { margin-right: 2.4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1667"]) .catalog-btn { margin-right: 2.4rem; width: 19rem; }
+:where(html[data-bp~="desk"][data-bp~="le1667"]) .actions { margin-left: 2.4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1667"]) .actions__divider { margin-left: 2.4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1667"]) .icon-btn--compare { margin-left: 2.4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1667"]) .icon-btn--fav { margin-left: 2.4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1667"]) .cart-btn { margin-left: 3rem; width: 19rem; padding-left: 2.4rem; }
+
+                                            
+:where(html[data-bp~="desk"][data-bp~="le1310"]) .header__main {
+    height: auto; flex-wrap: wrap; row-gap: 1.4rem;
+    padding-bottom: calc(1.8rem - var(--hp, 0) * .6rem); }
+:where(html[data-bp~="desk"][data-bp~="le1310"]) .search { order: 5; flex: 1 1 100%; width: 100%; max-width: none; }
+:where(html[data-bp~="desk"][data-bp~="le1310"]) .actions { margin-left: auto; }
+
+                                         
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .mega__inner { padding-inline: 4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .mega__cats { width: 38rem; padding-right: 2.4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .mega__panel { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 2.4rem; margin-left: 3rem; }
+:where(html[data-bp~="desk"][data-bp~="le1389"]) .mega__panel { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+                                                    
+:where(html[data-bp~="desk"][data-bp~="le1844"]) .catalog { grid-template-columns: repeat(4, 1fr); }
+:where(html[data-bp~="desk"][data-bp~="le1260"]) .catalog { grid-template-columns: repeat(3, 1fr); }
+
+                                   
+:where(html[data-bp~="desk"][data-bp~="le1833"]) .products,
+:where(html[data-bp~="desk"][data-bp~="le1833"]) .products--small { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 3.6rem; }
+:where(html[data-bp~="desk"][data-bp~="le1833"]) .pager { width: 100%; }
+:where(html[data-bp~="desk"][data-bp~="le1554"]) .products,
+:where(html[data-bp~="desk"][data-bp~="le1554"]) .products--small { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 3rem; }
+:where(html[data-bp~="desk"][data-bp~="le1554"]) .results { padding-left: 4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1389"]) .listing__head { flex-wrap: wrap; height: auto; row-gap: 1.6rem; padding-top: 1.4rem; align-items: flex-end; }
+:where(html[data-bp~="desk"][data-bp~="le1389"]) .sort { flex-wrap: wrap; row-gap: 1rem; }
+:where(html[data-bp~="desk"][data-bp~="le1389"]) .view { margin-left: 3rem; }
+:where(html[data-bp~="desk"][data-bp~="le1389"]) .pager__nav { grid-template-columns: repeat(5, 1fr); height: auto; }
+:where(html[data-bp~="desk"][data-bp~="le1389"]) .pager__cell { height: 7rem; }
+:where(html[data-bp~="desk"][data-bp~="le1389"]) .pager__cell:nth-child(n+6) { border-top: .1rem solid var(--line); }
+:where(html[data-bp~="desk"][data-bp~="le1389"]) .pager__cell:nth-child(5n+1) { border-left: 0; }
+:where(html[data-bp~="desk"][data-bp~="le1222"]) .products,
+:where(html[data-bp~="desk"][data-bp~="le1222"]) .products--small { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2.4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1222"]) .results { padding-left: 3rem; }
+
+                                                
+:where(html[data-bp~="desk"][data-bp~="le1833"]) .reviews { grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: 2rem; }
+:where(html[data-bp~="desk"][data-bp~="le1422"]) .reviews { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 2rem; }
+:where(html[data-bp~="desk"][data-bp~="le1111"]) .reviews { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+:where(html[data-bp~="desk"][data-bp~="le1389"]) .ptable th + th,
+:where(html[data-bp~="desk"][data-bp~="le1389"]) .ptable td + td { width: 16rem; }
+
+                                 
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .benefits .container { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 3rem; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .benefit__text { white-space: normal; }
+:where(html[data-bp~="desk"][data-bp~="le1667"]) .benefits .container { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 2.8rem; column-gap: 3rem; }
+:where(html[data-bp~="desk"][data-bp~="le1667"]) .benefit__text { white-space: normal; }
+:where(html[data-bp~="desk"][data-bp~="le1833"]) .footer__cols { grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: 2rem; }
+:where(html[data-bp~="desk"][data-bp~="le1833"]) .news { width: 100%; max-width: 25.4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1500"]) .footer__top { height: auto; padding-bottom: 4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1500"]) .footer__cols { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 3.6rem; }
+:where(html[data-bp~="desk"][data-bp~="le1500"]) .footer__col--contacts { grid-column: 3; }
+:where(html[data-bp~="desk"][data-bp~="le1222"]) .copy__in { flex-wrap: wrap; height: auto; gap: 1.6rem 2.4rem; padding-block: 2rem; }
+:where(html[data-bp~="desk"][data-bp~="le1222"]) .social { gap: 2.4rem; }
+
+                                 
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-body { display: block; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-item {
+    display: grid; height: auto; min-height: 11.8rem; align-items: center;
+    grid-template-columns: 2.8rem 19rem minmax(0, 1fr) 13.5rem 23rem 3.4rem;
+    grid-template-areas:
+      "chk img title  prices qty fav"
+      "chk img pickup prices qty ."
+      "chk img bonus  prices qty del";
+    column-gap: 1.8rem; row-gap: .4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-item::before,
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-item::after { display: none; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-item > * { position: static; transform: none; min-width: 0; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-check { grid-area: chk; align-self: center; width: 2.8rem; height: 2.8rem; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-item__img { grid-area: img; width: 19rem; height: 13rem; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-item__title { grid-area: title; width: auto; align-self: end; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-item__pickup { grid-area: pickup; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-item__bonus { grid-area: bonus; align-self: start; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-item__prices { grid-area: prices; align-items: flex-end; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-qty { grid-area: qty; position: relative; left: auto; top: auto; width: 23rem; height: 11.8rem; border-inline: .2rem solid #e6e8e4; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-item__fav { grid-area: fav; justify-self: center; align-self: start; width: 3.4rem; height: 3.1rem; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-item__del { grid-area: del; justify-self: center; align-self: end; width: 3rem; height: 3.4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-item__act { display: grid; place-items: center; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .cart-sum { position: static; width: 100%; max-width: 40rem; margin: 0 0 3.2rem auto; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .recs__viewport { width: auto; right: 6.3rem; }
+                                         
+:where(html[data-bp~="desk"][data-bp~="ge1600"][data-bp~="le1919"]) .cart-body { display: grid; grid-template-columns: minmax(0, 1fr) 35.3rem; column-gap: 4rem; align-items: start; }
+:where(html[data-bp~="desk"][data-bp~="ge1600"][data-bp~="le1919"]) .cart-sum { position: sticky; top: calc(var(--hdr-h, 12rem) + 2rem); width: auto; max-width: none; margin: 4rem 0 0; }
+                                     
+:where(html[data-bp~="desk"][data-bp~="le1222"]) .cart-item {
+    grid-template-columns: 2.8rem 19rem minmax(0, 1fr) 3.4rem;
+    grid-template-areas:
+      "chk img title  fav"
+      "chk img pickup ."
+      "chk img bonus  del"
+      "qty qty prices prices";
+    row-gap: 1.2rem; }
+:where(html[data-bp~="desk"][data-bp~="le1222"]) .cart-qty { border-inline: 0; width: 23rem; height: 5.4rem; margin-top: 1rem; }
+:where(html[data-bp~="desk"][data-bp~="le1222"]) .cart-qty__btn { top: 1rem; }
+:where(html[data-bp~="desk"][data-bp~="le1222"]) .cart-qty__input { top: 0; }
+:where(html[data-bp~="desk"][data-bp~="le1222"]) .cart-item__prices { flex-direction: row; align-items: center; justify-content: flex-end; gap: 1.6rem; }
+:where(html[data-bp~="desk"][data-bp~="le1222"]) .cart-item__old { align-self: center; }
+
+                                                 
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .co__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .sum,
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .go-btn { width: 100%; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .steps__i[data-s="2"] { left: 50%; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .oi { display: flex; align-items: center; height: auto; min-height: 14.8rem; padding-right: 2.9rem; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .oi__row { flex: 1; min-width: 0; height: auto; padding-block: .6rem; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .oi__name { width: auto; flex: 1; min-width: 0; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .oi__sep { position: static; flex: none; height: 7.9rem; margin: 0 2.4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .oi__price { position: static; flex: none; min-width: 9rem; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .oi .link { position: static; flex: none; margin-left: 2.4rem; }
+:where(html[data-bp~="desk"][data-bp~="le1919"]) .oi__msg { width: 100%; }
+:where(html[data-bp~="desk"][data-bp~="le1278"]) .co__grid { grid-template-columns: minmax(0, 1fr); row-gap: 3rem; }
+:where(html[data-bp~="desk"][data-bp~="le1278"]) .co__right { order: -1; margin-top: 2rem; }
+:where(html[data-bp~="desk"][data-bp~="le1278"]) .co__right .sec--first { margin-top: 8.6rem; }
+:where(html[data-bp~="desk"][data-bp~="le1278"]) .co__left,
+:where(html[data-bp~="desk"][data-bp~="le1278"]) .co__right { max-width: 90rem; }
+:where(html[data-bp~="desk"][data-bp~="le1278"]) .oi { flex-wrap: nowrap; }
+
+                                                                     
+:where(html[data-bp~="desk"]) .cmodal,
+:where(html[data-bp~="desk"]) .cmodal__overlay,
+:where(html[data-bp~="desk"]) .pm,
+:where(html[data-bp~="desk"]) .pm__overlay { inset: var(--hdr-h, 12.1rem) 0 0; }
+:where(html[data-bp~="desk"]) .city { top: var(--hdr-h, 12.1rem); }
+
+                                                                                               
+                                                                                             
+@media (min-width: 601px) and (max-width: 1000px) {
+  .cat-card img[src] { left: auto; right: 1.2rem; }
+}

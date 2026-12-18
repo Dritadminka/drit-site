@@ -1,0 +1,45 @@
+                                                                              
+.products--nophoto { row-gap: 1.5rem; }
+                                                                          
+.products--nophoto .product { height: 40.5rem; }
+.products--nophoto .card { min-height: 40.5rem; }
+.products--nophoto .phone-card__image {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  height: 19rem;
+  margin: .7rem -.7rem 0;
+  overflow: hidden;
+}
+.products--nophoto .phone-card__image img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+.products--nophoto .card__name {
+  margin-top: 1rem;
+  margin-top: 0;
+  padding-right: 4.4rem;
+  white-space: normal;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2;
+  min-height: 3.4rem;
+}
+.products--nophoto .card__rating { margin-top: 1.4rem; }
+.products--nophoto .card__prices { margin-top: 2rem; }
+.products--nophoto .card__round--fav { top: 2.1rem; }
+.products--nophoto .card__round--cmp { top: 5.9rem; }
+
+@media (max-width: 1000px) {
+  body .products--nophoto .product { height: 36rem; }
+  body .products--nophoto .card { min-height: 36rem; }
+  body .products--nophoto .phone-card__image { height: 16rem; }
+  body .products--nophoto .card__name { margin-top: .8rem; padding-right: 42px; min-height: 36px; }
+  body .products--nophoto .card__rating { margin-top: 10px; }
+  body .products--nophoto .card__prices { margin-top: 10px; }
+  body .products--nophoto .card__round--fav { top: 8px; }
+  body .products--nophoto .card__round--cmp { top: 48px; }
+}

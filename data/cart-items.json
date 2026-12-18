@@ -1,0 +1,31 @@
+[
+  {
+    "id": 1,
+    "title": "Ноутбук Asus Vivobook Go 15 E1504FA-BQ5029 Cool Silver",
+    "img": "img/cart/item1.png",
+    "old": 38499,
+    "price": 26999,
+    "bonus": 135,
+    "qty": 1,
+    "checked": true
+  },
+  {
+    "id": 2,
+    "title": "Бездротові навушники JBL T450BT Blue",
+    "img": "img/cart/item2.png",
+    "price": 1499,
+    "bonus": 79,
+    "qty": 1,
+    "checked": true
+  },
+  {
+    "id": 3,
+    "title": "Ноутбук Apple MacBook Neo 13\" A18 Pro 8/256GB 2026 (MHFD4UA/A) Citrus",
+    "img": "img/cart/item3.png",
+    "old": 45999,
+    "price": 40999,
+    "bonus": 205,
+    "qty": 1,
+    "checked": false
+  }
+]

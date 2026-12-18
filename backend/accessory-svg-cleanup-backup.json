@@ -1,0 +1,78 @@
+{
+  "products": [
+    {
+      "id": 55,
+      "article": "DEMO-ACC-004",
+      "was_active": true
+    },
+    {
+      "id": 56,
+      "article": "DEMO-ACC-005",
+      "was_active": true
+    },
+    {
+      "id": 57,
+      "article": "DEMO-ACC-006",
+      "was_active": true
+    },
+    {
+      "id": 60,
+      "article": "DEMO-ACC-009",
+      "was_active": true
+    },
+    {
+      "id": 61,
+      "article": "DEMO-ACC-010",
+      "was_active": true
+    },
+    {
+      "id": 62,
+      "article": "DEMO-ACC-011",
+      "was_active": true
+    }
+  ],
+  "image_rows": [
+    {
+      "product_id": 60,
+      "image_url": "img/accessories/earbuds.svg",
+      "alt_text": "Навушники Apple AirPods Pro 3",
+      "sort_order": 0,
+      "is_main": true
+    },
+    {
+      "product_id": 61,
+      "image_url": "img/accessories/earbuds.svg",
+      "alt_text": "Навушники Canyon OnRun 11 TWS",
+      "sort_order": 0,
+      "is_main": true
+    },
+    {
+      "product_id": 62,
+      "image_url": "img/accessories/headphones.svg",
+      "alt_text": "Навушники Apple AirPods Max 2",
+      "sort_order": 0,
+      "is_main": true
+    },
+    {
+      "product_id": 56,
+      "image_url": "img/accessories/hub.svg",
+      "alt_text": "Хаб Cablexpert USB-C 3-в-1",
+      "sort_order": 0,
+      "is_main": true
+    },
+    {
+      "product_id": 57,
+      "image_url": "img/accessories/hub.svg",
+      "alt_text": "Хаб UGREEN USB-C 8-в-1",
+      "sort_order": 0,
+      "is_main": true
+    },
+    {
+      "product_id": 55,
+      "image_url": "img/accessories/mouse.svg",
+      "alt_text": "Миша Logitech Pebble M350s",
+      "sort_order": 0,
+      "is_main": true
+    }
+  ]
+}

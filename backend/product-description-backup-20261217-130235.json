@@ -1,0 +1,457 @@
+[
+  {
+    "id": 1,
+    "article": "DEMO-LAP-01",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 12
+  },
+  {
+    "id": 2,
+    "article": "DEMO-LAP-02",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 11
+  },
+  {
+    "id": 3,
+    "article": "DEMO-LAP-03",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 6
+  },
+  {
+    "id": 4,
+    "article": "DEMO-LAP-04",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 11
+  },
+  {
+    "id": 5,
+    "article": "DEMO-LAP-05",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 8
+  },
+  {
+    "id": 6,
+    "article": "DEMO-LAP-06",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 9
+  },
+  {
+    "id": 7,
+    "article": "DEMO-LAP-07",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 8
+  },
+  {
+    "id": 8,
+    "article": "DEMO-LAP-08",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 7
+  },
+  {
+    "id": 9,
+    "article": "DEMO-LAP-09",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 6
+  },
+  {
+    "id": 10,
+    "article": "DEMO-LAP-10",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 17
+  },
+  {
+    "id": 11,
+    "article": "DEMO-LAP-11",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 11
+  },
+  {
+    "id": 12,
+    "article": "DEMO-LAP-12",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 9
+  },
+  {
+    "id": 13,
+    "article": "DEMO-LAP-13",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 9
+  },
+  {
+    "id": 14,
+    "article": "DEMO-LAP-14",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 11
+  },
+  {
+    "id": 15,
+    "article": "DEMO-LAP-15",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 12
+  },
+  {
+    "id": 16,
+    "article": "DEMO-LAP-16",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 7
+  },
+  {
+    "id": 28,
+    "article": "DEMO-PHONE-01",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 29,
+    "article": "DEMO-PHONE-02",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 30,
+    "article": "DEMO-PHONE-03",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 31,
+    "article": "DEMO-PHONE-04",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 32,
+    "article": "DEMO-PHONE-05",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 33,
+    "article": "DEMO-PHONE-06",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 34,
+    "article": "DEMO-PHONE-07",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 35,
+    "article": "DEMO-PHONE-08",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 36,
+    "article": "DEMO-PHONE-09",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 37,
+    "article": "DEMO-PHONE-10",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 38,
+    "article": "DEMO-PHONE-11",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 39,
+    "article": "DEMO-PHONE-12",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 40,
+    "article": "DEMO-PHONE-13",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 41,
+    "article": "DEMO-PHONE-14",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 42,
+    "article": "DEMO-PHONE-15",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 43,
+    "article": "DEMO-PHONE-16",
+    "is_active": true,
+    "description": "Демонстраційний товар із макета фронтенду. Характеристики наведені для прикладу.",
+    "photo_count_used": 0
+  },
+  {
+    "id": 45,
+    "article": "DEMO-HOME-ECOFLOW-01",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 1
+  },
+  {
+    "id": 46,
+    "article": "DEMO-HOME-GAMEPAD-01",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 1
+  },
+  {
+    "id": 47,
+    "article": "DEMO-HOME-IPHONE-01",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 1
+  },
+  {
+    "id": 48,
+    "article": "DEMO-HOME-JBL-TWS-01",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 1
+  },
+  {
+    "id": 49,
+    "article": "DEMO-HOME-KRAUFF-PAN-01",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 1
+  },
+  {
+    "id": 50,
+    "article": "DEMO-HOME-TEFAL-POT-01",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 1
+  },
+  {
+    "id": 51,
+    "article": "DEMO-HOME-WATCH-01",
+    "is_active": true,
+    "description": null,
+    "photo_count_used": 1
+  },
+  {
+    "id": 52,
+    "article": "DEMO-ACC-001",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 53,
+    "article": "DEMO-ACC-002",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 54,
+    "article": "DEMO-ACC-003",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 55,
+    "article": "DEMO-ACC-004",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 56,
+    "article": "DEMO-ACC-005",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 57,
+    "article": "DEMO-ACC-006",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 58,
+    "article": "DEMO-ACC-007",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 59,
+    "article": "DEMO-ACC-008",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 60,
+    "article": "DEMO-ACC-009",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 61,
+    "article": "DEMO-ACC-010",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 62,
+    "article": "DEMO-ACC-011",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 63,
+    "article": "DEMO-ACC-012",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 64,
+    "article": "DEMO-ACC-013",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 65,
+    "article": "DEMO-ACC-014",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 66,
+    "article": "DEMO-ACC-015",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 67,
+    "article": "DEMO-ACC-016",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 68,
+    "article": "DEMO-ACC-017",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 69,
+    "article": "DEMO-ACC-018",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 70,
+    "article": "DEMO-ACC-019",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 71,
+    "article": "DEMO-ACC-020",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 72,
+    "article": "DEMO-ACC-021",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 73,
+    "article": "DEMO-ACC-022",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 74,
+    "article": "DEMO-ACC-023",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 75,
+    "article": "DEMO-ACC-024",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 76,
+    "article": "DEMO-ACC-025",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  },
+  {
+    "id": 77,
+    "article": "DEMO-ACC-026",
+    "is_active": true,
+    "description": "Аксесуар для ноутбуків та комп’ютерної техніки.",
+    "photo_count_used": 1
+  }
+]

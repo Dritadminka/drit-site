@@ -1,0 +1,109 @@
+.main { padding: 3.4rem 0 12rem; }
+
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  column-gap: 2.1rem;
+  row-gap: 2rem;
+}
+.catalog li[hidden], .catalog[hidden], .empty[hidden] { display: none; }
+
+.cat-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 10.2rem;
+  padding-left: 2rem;
+  background: var(--card);
+  border-radius: 2rem;
+  overflow: hidden;
+  transition: transform .25s ease;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  will-change: transform;
+}
+
+                                                                   
+.cat-card {
+  --hl-1: #e2d9ff; --hl-2: #ebe5fe; --hl-3: #f4f1ff; --hl-4: #faf8ff;
+}
+                  
+.catalog li:nth-child(1) .cat-card,
+.catalog li:nth-child(5) .cat-card,
+.catalog li:nth-child(9) .cat-card {
+  --hl-1: #d2e5ff; --hl-2: #dfedff; --hl-3: #edf4ff; --hl-4: #f7faff;
+}
+                                      
+.catalog li:nth-child(2) .cat-card,
+.catalog li:nth-child(6) .cat-card,
+.catalog li:nth-child(10) .cat-card {
+  --hl-1: #ffd9d9; --hl-2: #ffe6e4; --hl-3: #fff1f0; --hl-4: #fff8f8;
+}
+                   
+.catalog li:nth-child(3) .cat-card,
+.catalog li:nth-child(7) .cat-card,
+.catalog li:nth-child(11) .cat-card {
+  --hl-1: #ffefb3; --hl-2: #fff3c9; --hl-3: #fff9e3; --hl-4: #fffcf1;
+}
+                                    
+
+.cat-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 283 102' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='b' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='2.2'/%3E%3C/filter%3E%3C/defs%3E%3Cg fill='none' stroke='%23fff' stroke-opacity='.7' stroke-width='15' stroke-linecap='round' filter='url(%23b)'%3E%3Cpath d='M-10 96H78Q93 96 93 81V66'/%3E%3Cpath d='M166 -8V44Q166 58 180 58H212'/%3E%3C/g%3E%3C/svg%3E") center / 100% 100% no-repeat,
+    linear-gradient(225deg, var(--hl-1) 0%, var(--hl-2) 42%, var(--hl-3) 72%, var(--hl-4) 100%);
+  opacity: 0;
+  transition: opacity .25s ease;
+}
+@media (hover: hover) {
+  .cat-card:hover::before { opacity: 1; }
+  .cat-card:hover { transform: scale(1.05); z-index: 2; }
+}
+.cat-card:focus-visible::before { opacity: 1; }
+.cat-card:focus-visible { transform: scale(1.05); z-index: 2; }
+@media (prefers-reduced-motion: reduce) {
+  .cat-card { transition: none; }
+  .cat-card:hover, .cat-card:focus-visible { transform: none; }
+}
+
+.cat-card__title {
+  position: relative;
+  z-index: 1;
+  font-size: 1.8rem;
+  line-height: 2rem;
+  font-weight: 400;
+}
+
+.cat-card img {
+  -webkit-user-drag: none;
+  position: absolute;
+  display: block;
+  width: auto;
+  max-width: none;
+  pointer-events: none;
+}
+
+.cat-card img[src*="tv"] { left: 17.5rem; top: 0; height: 10.2rem; }
+.cat-card img[src*="smartphones"] { left: 16.6rem; top: 0.8rem; height: 18.2rem; }
+.cat-card img[src*="laptops"] { left: 13.5rem; top: 0.8rem; height: 12.2rem; }
+.cat-card img[src*="kitchen"] { left: 14.1rem; top: 0.5rem; height: 12.8rem; }
+.cat-card img[src*="home"] { left: 13.7rem; top: 0.3rem; height: 17rem; }
+.cat-card img[src*="audio"] { left: 17.2rem; top: 0.5rem; height: 9.8rem; }
+.cat-card img[src*="watch"] { left: 16.6rem; top: 0.4rem; height: 11rem; }
+.cat-card img[src*="gaming"] { left: 13.2rem; top: 1.9rem; height: 9.2rem; }
+.cat-card img[src*="power"] { left: 14.9rem; top: -2.4rem; height: 12.2rem; }
+.cat-card img[src*="sport"] { left: 11.7rem; top: 0.5rem; height: 9.2rem; }
+.cat-card img[src*="dishes"] { left: 11.9rem; top: -0.1rem; height: 11rem; }
+.cat-card img[src*="chemistry"] { left: 15.6rem; top: 0.5rem; height: 13.2rem; }
+
+.empty { text-align: center; padding: 8rem 0; color: #6b6f68; font-size: 2.6rem; }
+
+@media (max-width: 1000px) {
+  .catalog { grid-template-columns: repeat(3, 1fr); column-gap: 2rem; row-gap: 2rem; }
+  .cat-card { height: 13rem; padding-left: 2.2rem; }
+  .cat-card__title { font-size: 2.6rem; line-height: 3rem; }
+}
+@media (max-width: 520px) { .catalog { grid-template-columns: repeat(2, 1fr); } }

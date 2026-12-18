@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Оформлення замовлення — Drit</title>
+  <script>
+                                                                                                                     
+(function () {
+  var d = document.documentElement, T = [1919, 1844, 1833, 1667, 1554, 1500, 1422, 1389, 1310, 1278, 1260, 1222, 1111];
+  function update() {
+    var w = window.innerWidth, sw = window.screen.width || w, bp = '';
+    if (w > 1000) {
+      var rem = (w >= sw * 0.97 && w <= sw * 1.03) ? w / 192 : Math.min(sw / 192, w / 102);
+      d.style.fontSize = rem + 'px';
+      var D = w / rem * 10;
+      bp = 'desk';
+      for (var i = 0; i < T.length; i++) if (D <= T[i]) bp += ' le' + T[i];
+      if (D >= 1600) bp += ' ge1600';
+      if (D >= 1921) bp += ' ge1921';
+    } else {
+      d.style.fontSize = '';
+    }
+    d.setAttribute('data-bp', bp);
+  }
+  update();
+  window.addEventListener('resize', update);
+})();
+</script>
+  <link rel="icon" href="img/favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Unbounded:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/vendor/uicons-regular-rounded.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/mega-menu.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <link rel="stylesheet" href="css/checkout.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/mobile.css">
+</head>
+<body class="checkout-page">
+
+  <header class="header">
+    <div class="container">
+      <div class="topbar">
+        <div class="topbar__left">
+          <span class="topbar__lang"><span class="flag"></span>УКР</span>
+          <a href="#" class="topbar__city">Івано-Франківськ
+            <i class="fi fi-rr-marker"></i>
+          </a>
+        </div>
+        <nav class="topbar__nav">
+          <a href="#">Акції</a>
+          <a href="#">Магазини</a>
+          <a href="#">Доставка</a>
+          <a href="#">Повернення</a>
+          <a href="#">Допомога</a>
+        </nav>
+      </div>
+
+      <div class="header__main">
+        <a href="index.html" class="logo"><img src="img/DritLogoHightRes.png" alt="Drit"></a>
+
+        <button class="catalog-btn" id="catalogBtn" aria-expanded="false" aria-controls="megaMenu">
+          Каталог
+          <svg class="catalog-btn__open" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1.5" y="1.5" width="6" height="6" rx="2"/><rect x="10.5" y="1.5" width="6" height="6" rx="2"/><rect x="1.5" y="10.5" width="6" height="6" rx="2"/><rect x="10.5" y="10.5" width="6" height="6" rx="2"/></svg>
+          <svg class="catalog-btn__close" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 2l24 24M26 2 2 26"/></svg>
+        </button>
+
+        <form class="search" id="searchForm" role="search">
+          <input type="search" id="searchInput" class="search__input" aria-label="Пошук по каталогу" autocomplete="off">
+          <button type="submit" class="search__btn" aria-label="Шукати">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg>
+          </button>
+        </form>
+
+        <div class="actions">
+          <button class="icon-btn icon-btn--profile" id="profileBtn" type="button" aria-label="Профіль" aria-haspopup="dialog">
+            <svg width="31" height="34" viewBox="0 0 31 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="15.5" cy="9" r="7.5"/><path d="M2 33c0-7.5 6-13 13.5-13S29 25.5 29 33"/></svg>
+          </button>
+          <span class="actions__divider" aria-hidden="true"></span>
+          <button class="icon-btn icon-btn--compare" aria-label="Порівняння">
+            <svg width="46" height="43" viewBox="0 0 46 43" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(.5 4.5)"><path d="M.8 4.8H18.1M23.9 4.8H44.2"/><circle cx="21" cy="4.8" r="2.7"/><path d="M9.3 12.7L3.34 22.92A6.9 6.9 0 1 0 15.26 22.92ZM2.6000000000000005 24.8H16.0M33.5 12.7L27.54 22.92A6.9 6.9 0 1 0 39.46 22.92ZM26.8 24.8H40.2"/></g></svg>
+          </button>
+          <a href="wishlist.html" class="icon-btn icon-btn--fav" id="favBtn" aria-label="Обране">
+            <svg width="24" height="22" viewBox="0 0 24 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 20S2 14 2 7.5A5 5 0 0 1 12 5a5 5 0 0 1 10 2.5C22 14 12 20 12 20Z"/></svg>
+            <span class="fav-count" id="favCount" hidden>0</span>
+          </a>
+          <a href="cart.html" class="cart-btn is-open" aria-label="Кошик" aria-current="page">
+            Кошик
+            <svg class="cart-btn__x" width="30" height="30" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 2l24 24M26 2 2 26"/></svg>
+            <span class="cart-btn__count" id="cartCount">1</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="mega" id="megaMenu" hidden>
+    <div class="mega__inner">
+      <ul class="mega__cats" id="megaCats"></ul>
+      <div class="mega__panel" id="megaPanel"></div>
+    </div>
+  </div>
+
+  <main class="co">
+    <div class="container">
+      <div class="co__head">
+        <a href="javascript:history.back()" class="co__back" id="coBack" aria-label="Назад">
+          <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 7H1m6-6L1 7l6 6"/></svg>
+        </a>
+        <h1 class="co__title" id="coTitle">Заповніть інформацію по доставці</h1>
+      </div>
+
+      <div class="co__grid">
+                             
+        <div class="co__left">
+          <div id="stepDelivery">
+            <section class="sec sec--first">
+              <h2 class="sec__label">01. Дані отримувача</h2>
+
+              <div class="box" id="cityBox">
+                <div class="box__view">
+                  <div class="box__text">
+                    <div class="box__title" id="cityName">Івано-Франківськ</div>
+                    <div class="box__sub" id="cityRegion">Івано-Франківська область</div>
+                  </div>
+                  <button class="link" type="button" data-edit="city">Змінити <i class="go"></i></button>
+                </div>
+              </div>
+
+              <div class="box box--recipient" id="recipientBox">
+                <div class="box__view">
+                  <div class="box__text">
+                    <div class="box__title">Одержувач замовлення</div>
+                    <div class="box__sub" id="recName">Вкажіть ім’я</div>
+                    <div class="box__sub" id="recPhone">Вкажіть номер телефону</div>
+                  </div>
+                  <button class="link" type="button" data-edit="recipient">Змінити <i class="go"></i></button>
+                </div>
+              </div>
+            </section>
+
+            <section class="sec">
+              <h2 class="sec__label">02. Спосіб отримання</h2>
+              <div class="seg" role="tablist" aria-label="Спосіб отримання">
+                <button class="seg__btn is-active" type="button" role="tab" aria-selected="true" data-mode="pickup">Самовивіз</button>
+                <button class="seg__btn" type="button" role="tab" aria-selected="false" data-mode="courier">Кур’єром <small>(від 399₴)</small></button>
+              </div>
+            </section>
+
+            <section class="sec">
+              <h2 class="sec__label" id="optsLabel">03. Місце отримання</h2>
+              <div class="opts" id="opts"></div>
+            </section>
+          </div>
+
+          <div id="stepPayment" hidden>
+            <section class="sec sec--first">
+              <h2 class="sec__label">01. Спосіб оплати</h2>
+              <div class="opts" id="payOpts"></div>
+            </section>
+            <p class="co__msg" id="coMsg" role="alert"></p>
+          </div>
+
+          <div id="stepDone" hidden>
+            <section class="sec sec--first">
+              <h2 class="sec__label">Замовлення оформлено</h2>
+              <div class="box box--done">
+                <div class="box__text">
+                  <div class="box__title">Номер замовлення: <span id="orderNumber"></span></div>
+                  <div class="box__sub">Ми зв’яжемося з вами для підтвердження.</div>
+                </div>
+                <a class="link" href="index.html">На головну <i class="go"></i></a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+                              
+        <div class="co__right">
+          <ol class="steps" id="steps" aria-label="Кроки оформлення">
+            <li class="steps__i is-active" data-s="1"><span class="steps__dot"></span><span class="steps__t">Доставка</span></li>
+            <li class="steps__i" data-s="2"><span class="steps__dot"></span><span class="steps__t">Оплата</span></li>
+            <li class="steps__i" data-s="3"><span class="steps__dot"></span><span class="steps__t">Підтвердження</span></li>
+          </ol>
+
+          <section class="sec sec--first">
+            <h2 class="sec__label" id="itemsLabel">04. Товари в замовленні</h2>
+            <div class="oi-wrap" id="items"><div class="oi"><p class="oi__msg">Завантажую кошик…</p></div></div>
+          </section>
+
+          <section class="sec">
+            <h2 class="sec__label">05. Промокод</h2>
+            <form class="promo" id="promoForm" novalidate>
+              <input class="promo__inp" id="promoInp" placeholder="Введіть промокод" maxlength="40" autocomplete="off" aria-label="Промокод">
+              <button class="promo__add" type="submit" aria-label="Застосувати промокод"></button>
+            </form>
+            <p class="promo__msg" id="promoMsg" role="status"></p>
+          </section>
+
+          <section class="sec">
+            <h2 class="sec__label">06. Підсумок замовлення</h2>
+            <dl class="sum">
+              <div class="sum__r"><dt id="sumCountLabel">1 товар на суму</dt><dd id="sumItems">0₴</dd></div>
+              <div class="sum__r" id="sumDiscRow"><dt>Знижка</dt><dd id="sumDisc">0₴</dd></div>
+              <div class="sum__r"><dt>Доставка</dt><dd id="sumDelivery" class="sum__free">Безкоштовно</dd></div>
+              <div class="sum__r sum__r--total"><dt>Загальна сума</dt><dd id="sumTotal">0₴</dd></div>
+            </dl>
+            <button class="go-btn" id="goBtn" type="button" disabled>Перейти до оплати</button>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="city" id="cityModal" hidden>
+    <div class="city__overlay" data-city-close></div>
+    <section class="city__box" role="dialog" aria-modal="true" aria-labelledby="cityTitle">
+      <h2 class="city__title" id="cityTitle">Оберіть своє місто</h2>
+      <button class="city__close" type="button" aria-label="Закрити" data-city-close>
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 1l24 24M25 1 1 25"/></svg>
+      </button>
+      <form class="city__search" id="citySearch" autocomplete="off" novalidate>
+        <svg width="21" height="21" viewBox="0 0 21 21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="9" cy="9" r="7.5"/><path d="m14.500 14.500 5.500 5.500"/></svg>
+        <input class="city__inp" id="cityInp" placeholder="Вкажіть населений пункт України" maxlength="120" aria-label="Населений пункт">
+        <ul class="city__res" id="cityRes" hidden></ul>
+      </form>
+      <div class="city__chips" id="cityChips"></div>
+      <hr class="city__hr">
+      <button class="city__save" id="citySave" type="button">Зберегти</button>
+    </section>
+  </div>
+
+  <div class="city" id="recModal" hidden>
+    <div class="city__overlay" data-rec-close></div>
+    <section class="city__box city__box--rec" role="dialog" aria-modal="true" aria-labelledby="recTitle">
+      <h2 class="city__title" id="recTitle">Одержувач замовлення</h2>
+      <button class="city__close" type="button" aria-label="Закрити" data-rec-close>
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 1l24 24M25 1 1 25"/></svg>
+      </button>
+      <div class="rec__tabs" role="tablist" aria-label="Хто отримує замовлення">
+        <button class="rec__tab is-active" type="button" role="tab" aria-selected="true" data-who="self">Я — одержувач</button>
+        <button class="rec__tab" type="button" role="tab" aria-selected="false" data-who="other">Одержувач — інша людина</button>
+      </div>
+      <form class="rec__form" id="recForm" novalidate>
+        <div class="rf" data-field="phone">
+          <label class="rf__lbl" for="rec_phone">Номер телефону</label>
+          <input class="rf__inp" id="rec_phone" name="phone" type="tel" autocomplete="tel" maxlength="150" readonly>
+          <button class="rf__edit" type="button" aria-label="Змінити: Номер телефону"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13.600 4.400l4 4M3.500 18.500l.9-4.300L15 3.600a1.900 1.900 0 0 1 2.700 0l.7.7a1.900 1.900 0 0 1 0 2.700L7.800 17.600zM3 19h16"/></svg></button>
+        </div>
+        <div class="rf" data-field="name">
+          <label class="rf__lbl" for="rec_name">Ім’я</label>
+          <input class="rf__inp" id="rec_name" name="name" type="text" autocomplete="given-name" maxlength="150" readonly>
+          <button class="rf__edit" type="button" aria-label="Змінити: Ім’я"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13.600 4.400l4 4M3.500 18.500l.9-4.300L15 3.600a1.900 1.900 0 0 1 2.700 0l.7.7a1.900 1.900 0 0 1 0 2.700L7.800 17.600zM3 19h16"/></svg></button>
+        </div>
+        <div class="rf" data-field="surname">
+          <label class="rf__lbl" for="rec_surname">Прізвище</label>
+          <input class="rf__inp" id="rec_surname" name="surname" type="text" autocomplete="family-name" maxlength="150" readonly>
+          <button class="rf__edit" type="button" aria-label="Змінити: Прізвище"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13.600 4.400l4 4M3.500 18.500l.9-4.300L15 3.600a1.900 1.900 0 0 1 2.700 0l.7.7a1.900 1.900 0 0 1 0 2.700L7.800 17.600zM3 19h16"/></svg></button>
+        </div>
+        <div class="rf" data-field="email">
+          <label class="rf__lbl" for="rec_email">Електронна пошта</label>
+          <input class="rf__inp" id="rec_email" name="email" type="email" autocomplete="email" maxlength="150" readonly>
+          <button class="rf__edit" type="button" aria-label="Змінити: Електронна пошта"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13.600 4.400l4 4M3.500 18.500l.9-4.300L15 3.600a1.900 1.900 0 0 1 2.700 0l.7.7a1.900 1.900 0 0 1 0 2.700L7.800 17.600zM3 19h16"/></svg></button>
+        </div>
+      </form>
+      <p class="rec__err" id="recErr" role="alert"></p>
+      <hr class="city__hr rec__hr">
+      <button class="city__save rec__save" id="recSave" type="button">Зберегти</button>
+    </section>
+  </div>
+
+  <div class="city" id="courierModal" hidden>
+    <div class="city__overlay" data-dm-close></div>
+    <section class="city__box city__box--dm" role="dialog" aria-modal="true" aria-labelledby="dmTitle">
+      <h2 class="city__title" id="dmTitle">Доставка кур’єром</h2>
+      <button class="city__close" type="button" aria-label="Закрити" data-dm-close>
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 1l24 24M25 1 1 25"/></svg>
+      </button>
+
+      <div class="dm__col dm__col--addr">
+        <h3 class="dm__label">01. Адреса доставки</h3>
+        <input class="dm__inp" id="dm_street" placeholder="Назва вулиці" maxlength="150" autocomplete="street-address" aria-label="Назва вулиці">
+        <div class="dm__row">
+          <input class="dm__inp" id="dm_house" placeholder="№ будинку" maxlength="20" aria-label="Номер будинку">
+          <input class="dm__inp" id="dm_flat" placeholder="№ квартири" maxlength="20" aria-label="Номер квартири">
+        </div>
+        <div class="dm__extra">Додаткові послуги</div>
+        <label class="dm__check">
+          <input type="checkbox" id="dmLift" checked>
+          <span class="dm__box" aria-hidden="true"></span>
+          <span>Підняти на поверх <em>(Безкоштовно)</em></span>
+        </label>
+        <div id="dmFloorWrap"><input class="dm__inp" id="dm_floor" placeholder="Поверх" maxlength="10" inputmode="numeric" aria-label="Поверх"></div>
+      </div>
+
+      <div class="dm__col dm__col--date">
+        <h3 class="dm__label">02. Дата доставки</h3>
+        <div class="dm__dates" id="dmDates"></div>
+        <button class="dm__other" id="dmOther" type="button">
+          <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2.500" y="4.500" width="21" height="19" rx="3"/><path d="M2.500 10.500h21M8 2v5M18 2v5"/><path d="M8 15.500h.01M13 15.500h.01M18 15.500h.01M8 19.500h.01M13 19.500h.01M18 19.500h.01" stroke-width="1.8"/></svg>
+          <span id="dmOtherText">Обрати іншу дату</span>
+          <i class="go"></i>
+          <input class="dm__native" id="dmNative" type="date" tabindex="-1" aria-hidden="true">
+        </button>
+        <p class="dm__note">Доставка здійснюється протягом дня (орієнтовно з 12:00 по 20:00).</p>
+      </div>
+
+      <hr class="city__hr dm__hr">
+      <p class="dm__err" id="dmErr" role="alert"></p>
+      <button class="city__save dm__save" id="dmSave" type="button">Зберегти</button>
+    </section>
+  </div>
+
+  <div class="city" id="storeModal" hidden>
+    <div class="city__overlay" data-st-close></div>
+    <section class="city__box city__box--stores" role="dialog" aria-modal="true" aria-labelledby="stTitle">
+      <h2 class="city__title" id="stTitle">Магазини та точки Drit</h2>
+      <button class="city__close" type="button" aria-label="Закрити" data-st-close>
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 1l24 24M25 1 1 25"/></svg>
+      </button>
+      <div class="st__map" id="stMap"></div>
+      <div class="st__side">
+        <div id="stListView">
+        <h3 class="st__h">Оберіть точки видачі, які хочете побачити на карті</h3>
+        <div class="st__chips" id="stChips"></div>
+        <label class="st__search">
+          <svg width="21" height="21" viewBox="0 0 21 21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="9" cy="9" r="7.5"/><path d="m14.500 14.500 5.500 5.500"/></svg>
+          <input id="stSearch" placeholder="Введіть адресу або назву ТЦ" maxlength="120" autocomplete="off" aria-label="Пошук точки видачі">
+        </label>
+        <ul class="st__list" id="stList"></ul>
+        </div>
+        <div id="stDetail" hidden>
+          <button class="st__back" id="stBack" type="button">
+            <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 7H1m6-6L1 7l6 6"/></svg>
+            Назад до списку
+          </button>
+          <div class="st__scroll">
+            <div class="st__addr" id="stdAddr"></div>
+            <div class="st__tag st__tag--d" id="stdTag"></div>
+            <div class="st__info" id="stdInfo"></div>
+          </div>
+          <button class="st__take" id="stTake" type="button">Заберу звідси</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="js/mega-menu.js"></script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/search-typing.js"></script>
+  <script type="module" src="js/scrollbar.js"></script>
+  <script type="module" src="js/auth.js"></script>
+  <script type="module" src="js/checkout.js"></script>
+  <script type="module" src="js/layout.js"></script>
+  <script type="module" src="js/mobile.js"></script>
+</body>
+</html>

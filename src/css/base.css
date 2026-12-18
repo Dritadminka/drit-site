@@ -1,0 +1,89 @@
+:root {
+  --green: #57A513;
+  --green-bright: #75D322;
+  --dark: #1b1c1f;
+  --bg: #f3f7ef;
+  --card: #e4e7e1;
+  --muted: #a9aca7;
+  --text: #1b1c1f;
+}
+
+                                                                                                 
+                                                                                             
+                                                                                                   
+                                                                 
+html { font-size: calc(100vw / 192); }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; margin: 0; padding: 0; }
+button { font: inherit; cursor: pointer; border: 0; background: none; color: inherit; padding: 0; }
+img { display: block; }
+
+.container {
+  position: relative;
+  padding: 0 6rem;
+}
+
+:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+
+@media (max-width: 1000px) {
+                                                                                                       
+  html { font-size: clamp(5.2px, calc(5.2px + (100vw - 600px) * .0057), 7.7px); }
+  .container { padding: 0 2.8rem; }
+}
+
+                                                                 
+                                                                                           
+                                                                                              
+html.has-vscroll { scrollbar-width: none; }
+html.has-vscroll::-webkit-scrollbar { display: none; }
+
+.vscroll {
+  position: fixed; right: 0; top: 0; bottom: 0;
+  width: 1.4rem; z-index: 25;
+  opacity: 0; pointer-events: none;
+  transition: opacity .2s ease;
+}
+.vscroll.is-visible { opacity: 1; pointer-events: auto; }
+.vscroll__thumb {
+  position: absolute; right: .3rem; top: 0;
+  width: .8rem; min-height: 4rem; border-radius: .4rem;
+  background: #c3c6c0;
+  transition: background .15s ease;
+  touch-action: none;
+}
+.vscroll__thumb::before { content: ""; position: absolute; inset: 0 -.3rem; }                                
+.vscroll:hover .vscroll__thumb, .vscroll.is-dragging .vscroll__thumb { background: var(--muted); }
+body.is-vscroll-dragging { user-select: none; cursor: grabbing; }
+
+                                                          
+@media (min-width: 1001px) {
+  .mega::-webkit-scrollbar { width: .8rem; }
+  .mega::-webkit-scrollbar-track { background: transparent; }
+  .mega::-webkit-scrollbar-thumb { background: #c3c6c0; border-radius: .4rem; }
+  .mega::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+}
+@supports not selector(::-webkit-scrollbar) {
+  .mega { scrollbar-width: thin; scrollbar-color: #c3c6c0 transparent; }
+}
+
+                                                                     
+.cmp-toast {
+  position: fixed; left: 50%; bottom: 3rem; z-index: 60; max-width: calc(100vw - 4rem);
+  padding: 1.4rem 2.4rem; border-radius: .8rem; background: var(--dark); color: #fff;
+  font-size: 1.6rem; line-height: 2rem; text-align: center;
+  opacity: 0; transform: translate(-50%, 1.2rem); pointer-events: none;
+  transition: opacity .2s ease, transform .2s ease;
+}
+.cmp-toast.is-on { opacity: 1; transform: translate(-50%, 0); }

@@ -1,0 +1,342 @@
+{
+  "recent": [
+    {
+      "n": "Ноутбук ігровий Acer Nitro V 15 ANV15...",
+      "key": "04-acer-nitro-v-15",
+      "src": "img/laptops/04-acer-nitro-v-15.png",
+      "old": 54999,
+      "price": 48999,
+      "bonus": 245,
+      "rating": [
+        "4.9/5",
+        193
+      ]
+    },
+    {
+      "n": "Ноутбук ASUS Vivobook 15 X1504MA-...",
+      "key": "06-asus-vivobook-15",
+      "src": "img/laptops/06-asus-vivobook-15.png",
+      "old": 39999,
+      "price": 33499,
+      "bonus": 176,
+      "rating": [
+        "5/5",
+        4
+      ]
+    },
+    {
+      "n": "Ігровий ноутбук ASUS TUF Gaming F1...",
+      "key": "15-asus-tuf-gaming",
+      "src": "img/laptops/15-asus-tuf-gaming.png",
+      "price": 88999,
+      "bonus": 405
+    },
+    {
+      "n": "Ноутбук Apple MacBook Pro 16' M5 Pro...",
+      "key": "13-apple-macbook-pro-16",
+      "src": "img/laptops/13-apple-macbook-pro-16.png",
+      "old": 208999,
+      "price": 189399,
+      "bonus": 1894,
+      "dots": [
+        "#d4d4d4"
+      ]
+    },
+    {
+      "n": "Ноутбук ігровий Lenovo LOQ Essential...",
+      "key": "14-lenovo-loq-essential",
+      "src": "img/laptops/14-lenovo-loq-essential.png",
+      "old": 54999,
+      "price": 47999,
+      "bonus": 480,
+      "rating": [
+        "5/5",
+        3
+      ]
+    },
+    {
+      "n": "Ноутбук Acer Aspire Lite AL15-53P (NX...",
+      "key": "01-acer-aspire-lite-al15-53p",
+      "src": "img/laptops/01-acer-aspire-lite-al15-53p.png",
+      "old": 29999,
+      "price": 23999,
+      "bonus": 239,
+      "rating": [
+        "4.8/5",
+        34
+      ]
+    },
+    {
+      "n": "Ноутбук DREAM MACHINES RG5050-1...",
+      "key": "16-dream-machines-rg5050",
+      "src": "img/laptops/16-dream-machines-rg5050.png",
+      "old": 75999,
+      "price": 69999,
+      "bonus": 250,
+      "rating": [
+        "5/5",
+        1
+      ]
+    },
+    {
+      "n": "Ноутбук Apple MacBook Neo 13\" A18 P...",
+      "key": "05-apple-macbook-neo-13",
+      "src": "img/laptops/05-apple-macbook-neo-13.png",
+      "old": 45999,
+      "price": 40999,
+      "bonus": 205,
+      "rating": [
+        "4.3/5",
+        13
+      ],
+      "dots": [
+        "#f2b8c0",
+        "#d4d4d4",
+        "#7fb2e6"
+      ]
+    }
+  ],
+  "sale": [
+    {
+      "n": "Ноутбук DREAM MACHINES RG5050-1...",
+      "key": "16-dream-machines-rg5050",
+      "src": "img/laptops/16-dream-machines-rg5050.png",
+      "old": 75999,
+      "price": 69999,
+      "bonus": 250,
+      "rating": [
+        "5/5",
+        1
+      ]
+    },
+    {
+      "n": "Геймпад PlayStation DualSense",
+      "key": "main-dualsense",
+      "src": "img/main/e3ba1eff-c422-4287-baf0-147e9a430000.png",
+      "old": 3499,
+      "price": 2799,
+      "bonus": 74,
+      "rating": [
+        "4.8/5",
+        13
+      ],
+      "zoom": 0.97
+    },
+    {
+      "n": "Каструля Tefal G7194656 Duetto+ 24 c...",
+      "key": "main-tefal-duetto",
+      "src": "img/main/2e3a0be0-3968-4d84-a996-abfbd527fa61.png",
+      "old": 2349,
+      "price": 1799,
+      "bonus": 45,
+      "rating": [
+        "4.8/5",
+        28
+      ],
+      "zoom": 0.985
+    },
+    {
+      "n": "Зарядна станція універсальна EcoFlo...",
+      "key": "main-ecoflow",
+      "src": "img/main/8721f9d3-8b6c-495c-a376-9579a2e676f3.png",
+      "old": 58500,
+      "price": 52999,
+      "bonus": 180,
+      "rating": [
+        "4.7/5",
+        10
+      ],
+      "zoom": 1.04
+    },
+    {
+      "n": "Смартфон Apple iPhone 18 Pro Max 25...",
+      "key": "main-iphone-18-pro-max",
+      "src": "img/main/3bd30145-c0dd-46ad-86ac-b05677578b2d.png",
+      "old": 89999,
+      "price": 84999,
+      "bonus": 405,
+      "rating": [
+        "5/5",
+        279
+      ],
+      "zoom": 0.97,
+      "dy": 0.3
+    },
+    {
+      "n": "Смарт-годинник Samsung Galaxy Watc...",
+      "key": "main-galaxy-watch",
+      "src": "img/main/4d2be367-be16-46a2-a1f7-90f15dadd105.png",
+      "old": 18890,
+      "price": 16999,
+      "bonus": 129,
+      "rating": [
+        "4.9/5",
+        16
+      ],
+      "zoom": 1.11,
+      "dy": -0.2
+    },
+    {
+      "n": "Сковорода універсальна Krauff 25-45...",
+      "key": "main-krauff-pan",
+      "src": "img/main/a0bc53f4-b4c4-4a11-97da-1e3ea8af937e.png",
+      "old": 1130,
+      "price": 479,
+      "bonus": 25,
+      "rating": [
+        "4.8/5",
+        175
+      ]
+    },
+    {
+      "n": "Ноутбук Acer Aspire Lite AL15-53P (NX...",
+      "key": "01-acer-aspire-lite-al15-53p",
+      "src": "img/laptops/01-acer-aspire-lite-al15-53p.png",
+      "old": 29999,
+      "price": 23999,
+      "bonus": 239,
+      "rating": [
+        "4.8/5",
+        34
+      ]
+    },
+    {
+      "n": "Навушники вкладиші бездротові TWS...",
+      "key": "main-jbl-tws",
+      "src": "img/main/face7b1e-4bd0-44f8-8aea-459b46b1004e.png",
+      "old": 3785,
+      "price": 3399,
+      "bonus": 55,
+      "rating": [
+        "4.6/5",
+        63
+      ],
+      "zoom": 0.97,
+      "dy": 0.25
+    }
+  ],
+  "news": [
+    {
+      "n": "Ноутбук DREAM MACHINES RG5050-1...",
+      "key": "16-dream-machines-rg5050",
+      "src": "img/laptops/16-dream-machines-rg5050.png",
+      "old": 75999,
+      "price": 69999,
+      "bonus": 250,
+      "rating": [
+        "5/5",
+        1
+      ]
+    },
+    {
+      "n": "Навушники вкладиші бездротові TWS...",
+      "key": "main-jbl-tws",
+      "src": "img/main/face7b1e-4bd0-44f8-8aea-459b46b1004e.png",
+      "old": 3785,
+      "price": 3399,
+      "bonus": 55,
+      "rating": [
+        "4.6/5",
+        63
+      ],
+      "zoom": 0.97,
+      "dy": 0.25
+    },
+    {
+      "n": "Смартфон Apple iPhone 18 Pro Max 25...",
+      "key": "main-iphone-18-pro-max",
+      "src": "img/main/3bd30145-c0dd-46ad-86ac-b05677578b2d.png",
+      "old": 89999,
+      "price": 84999,
+      "bonus": 405,
+      "rating": [
+        "5/5",
+        279
+      ],
+      "zoom": 0.97,
+      "dy": 0.3
+    },
+    {
+      "n": "Геймпад PlayStation DualSense",
+      "key": "main-dualsense",
+      "src": "img/main/e3ba1eff-c422-4287-baf0-147e9a430000.png",
+      "old": 3499,
+      "price": 2799,
+      "bonus": 74,
+      "rating": [
+        "4.8/5",
+        13
+      ],
+      "zoom": 0.97
+    },
+    {
+      "n": "Ноутбук Apple MacBook Neo 13\" A18 P...",
+      "key": "05-apple-macbook-neo-13",
+      "src": "img/laptops/05-apple-macbook-neo-13.png",
+      "old": 45999,
+      "price": 40999,
+      "bonus": 205,
+      "rating": [
+        "4.3/5",
+        13
+      ],
+      "dots": [
+        "#f2b8c0",
+        "#d4d4d4",
+        "#7fb2e6"
+      ]
+    },
+    {
+      "n": "Зарядна станція універсальна EcoFlo...",
+      "key": "main-ecoflow",
+      "src": "img/main/8721f9d3-8b6c-495c-a376-9579a2e676f3.png",
+      "old": 58500,
+      "price": 52999,
+      "bonus": 180,
+      "rating": [
+        "4.7/5",
+        10
+      ],
+      "zoom": 1.04
+    },
+    {
+      "n": "Сковорода універсальна Krauff 25-45...",
+      "key": "main-krauff-pan",
+      "src": "img/main/a0bc53f4-b4c4-4a11-97da-1e3ea8af937e.png",
+      "old": 1130,
+      "price": 479,
+      "bonus": 25,
+      "rating": [
+        "4.8/5",
+        175
+      ]
+    },
+    {
+      "n": "Каструля Tefal G7194656 Duetto+ 24 c...",
+      "key": "main-tefal-duetto",
+      "src": "img/main/2e3a0be0-3968-4d84-a996-abfbd527fa61.png",
+      "old": 2349,
+      "price": 1799,
+      "bonus": 45,
+      "rating": [
+        "4.8/5",
+        28
+      ],
+      "zoom": 0.985
+    },
+    {
+      "n": "Смарт-годинник Samsung Galaxy Watc...",
+      "key": "main-galaxy-watch",
+      "src": "img/main/4d2be367-be16-46a2-a1f7-90f15dadd105.png",
+      "old": 18890,
+      "price": 16999,
+      "bonus": 129,
+      "rating": [
+        "4.9/5",
+        16
+      ],
+      "zoom": 1.11,
+      "dy": -0.2
+    }
+  ]
+}

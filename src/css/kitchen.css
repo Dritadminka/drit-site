@@ -1,0 +1,7 @@
+                                                                                             
+.card__desc { display: none; margin-top: .6rem; font-size: 1.05rem; line-height: 1.45rem; color: #a2a59f;
+  display: none; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; white-space: normal; }
+.card:hover .card__desc, .card:focus-within .card__desc { display: -webkit-box; }
+.card__specs + .card__desc + .card__line { margin-top: auto; }
+.card__specs { white-space: normal; }
+@media (max-width: 1000px) { body .card__desc, body .card:hover .card__desc, body .card:focus-within .card__desc { display: none; } }

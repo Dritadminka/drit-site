@@ -1,0 +1,491 @@
+[
+  {
+    "id": "brand",
+    "title": "Бренд",
+    "search": true,
+    "items": "brands",
+    "more": [
+      [
+        "Microsoft",
+        6
+      ],
+      [
+        "Razer",
+        5
+      ],
+      [
+        "Huawei",
+        12
+      ],
+      [
+        "Honor",
+        8
+      ],
+      [
+        "Samsung",
+        15
+      ],
+      [
+        "Chuwi",
+        7
+      ],
+      [
+        "Infinix",
+        4
+      ],
+      [
+        "Realme",
+        2
+      ],
+      [
+        "Alienware",
+        11
+      ]
+    ]
+  },
+  {
+    "id": "class",
+    "title": "Клас",
+    "items": [
+      [
+        "AI PC (Штучний Інтелект",
+        906
+      ],
+      [
+        "Для ігор",
+        753
+      ],
+      [
+        "Для бізнесу",
+        1020
+      ],
+      [
+        "Для роботи",
+        1771
+      ],
+      [
+        "Для навчання",
+        479
+      ],
+      [
+        "Для дизайнерів",
+        4
+      ],
+      [
+        "Універсальні",
+        1144
+      ]
+    ]
+  },
+  {
+    "id": "diagonal",
+    "title": "Діагональ екрану",
+    "items": [
+      [
+        "9\"-12,5\"",
+        3
+      ],
+      [
+        "13\"-13,9\"",
+        104
+      ],
+      [
+        "14\"",
+        652
+      ],
+      [
+        "15\"-15,6\"",
+        911
+      ],
+      [
+        "16\"-16,2\"",
+        885
+      ],
+      [
+        "17\" та більше",
+        248
+      ]
+    ]
+  },
+  {
+    "id": "cpuMaker",
+    "title": "Виробник процесора",
+    "items": [
+      [
+        "Intel",
+        1670
+      ],
+      [
+        "AMD",
+        874
+      ],
+      [
+        "Apple",
+        223
+      ],
+      [
+        "Mediatek",
+        2
+      ],
+      [
+        "Qualcomm Snapdragon",
+        2
+      ],
+      [
+        "NVIDIA",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "cpuSeries",
+    "title": "Серія процесора",
+    "search": true,
+    "items": [
+      [
+        "Apple M1",
+        1
+      ],
+      [
+        "Apple M2",
+        1
+      ],
+      [
+        "Apple M4",
+        44
+      ],
+      [
+        "Apple M5",
+        91
+      ],
+      [
+        "AMD Ryzen 7",
+        283
+      ],
+      [
+        "AMD Ryzen 9",
+        51
+      ],
+      [
+        "AMD Ryzen 5",
+        257
+      ],
+      [
+        "Intel Core i9",
+        39
+      ],
+      [
+        "Intel Core i7",
+        138
+      ],
+      [
+        "Intel Core i5",
+        202
+      ]
+    ],
+    "more": [
+      [
+        "Apple M3",
+        37
+      ],
+      [
+        "Apple M3 Pro",
+        22
+      ],
+      [
+        "Apple M4 Pro",
+        18
+      ],
+      [
+        "Apple M4 Max",
+        9
+      ],
+      [
+        "Apple M5 Pro",
+        31
+      ],
+      [
+        "Apple M5 Max",
+        12
+      ],
+      [
+        "AMD Ryzen 3",
+        64
+      ],
+      [
+        "AMD Ryzen AI 5",
+        45
+      ],
+      [
+        "AMD Ryzen AI 7",
+        38
+      ],
+      [
+        "AMD Ryzen AI 9",
+        17
+      ],
+      [
+        "AMD Ryzen 5 PRO",
+        26
+      ],
+      [
+        "AMD Ryzen 7 PRO",
+        19
+      ],
+      [
+        "AMD Ryzen 9 HX",
+        8
+      ],
+      [
+        "AMD Athlon",
+        14
+      ],
+      [
+        "Intel Core i3",
+        72
+      ],
+      [
+        "Intel Core 3",
+        41
+      ],
+      [
+        "Intel Core 5",
+        36
+      ],
+      [
+        "Intel Core 7",
+        28
+      ],
+      [
+        "Intel Core 9",
+        11
+      ],
+      [
+        "Intel Core Ultra 5",
+        57
+      ],
+      [
+        "Intel Core Ultra 7",
+        44
+      ],
+      [
+        "Intel Core Ultra 9",
+        15
+      ],
+      [
+        "Intel Core i5 H",
+        33
+      ],
+      [
+        "Intel Core i7 H",
+        21
+      ],
+      [
+        "Intel Core i9 HX",
+        13
+      ],
+      [
+        "Intel Celeron",
+        52
+      ],
+      [
+        "Intel Pentium",
+        18
+      ],
+      [
+        "Intel N100",
+        9
+      ],
+      [
+        "Intel N150",
+        16
+      ],
+      [
+        "Intel N200",
+        7
+      ],
+      [
+        "Intel N305",
+        5
+      ],
+      [
+        "Snapdragon X",
+        34
+      ],
+      [
+        "Snapdragon X Plus",
+        29
+      ],
+      [
+        "Snapdragon X Elite",
+        12
+      ],
+      [
+        "MediaTek Kompanio",
+        3
+      ],
+      [
+        "MediaTek Kompanio Ultra",
+        2
+      ],
+      [
+        "Intel Xeon",
+        4
+      ],
+      [
+        "Intel Core Ultra 5 H",
+        6
+      ]
+    ]
+  },
+  {
+    "id": "ram",
+    "title": "Об'єм ОЗП",
+    "items": [
+      [
+        "4 ГБ",
+        41
+      ],
+      [
+        "8 ГБ",
+        1204
+      ],
+      [
+        "12 ГБ",
+        63
+      ],
+      [
+        "16 ГБ",
+        1187
+      ],
+      [
+        "24 ГБ",
+        58
+      ],
+      [
+        "32 ГБ",
+        352
+      ],
+      [
+        "64 ГБ",
+        44
+      ]
+    ]
+  },
+  {
+    "id": "storage",
+    "title": "Об'єм накопичувача",
+    "items": [
+      [
+        "128 ГБ",
+        37
+      ],
+      [
+        "256 ГБ",
+        712
+      ],
+      [
+        "512 ГБ",
+        1536
+      ],
+      [
+        "1 ТБ",
+        684
+      ],
+      [
+        "2 ТБ",
+        71
+      ],
+      [
+        "4 ТБ",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "gpu",
+    "title": "Відеокарта",
+    "items": [
+      [
+        "Інтегрована",
+        1739
+      ],
+      [
+        "NVIDIA GeForce RTX 3050",
+        142
+      ],
+      [
+        "NVIDIA GeForce RTX 4050",
+        118
+      ],
+      [
+        "NVIDIA GeForce RTX 4060",
+        96
+      ],
+      [
+        "NVIDIA GeForce RTX 5050",
+        64
+      ],
+      [
+        "NVIDIA GeForce RTX 5060",
+        52
+      ]
+    ]
+  },
+  {
+    "id": "os",
+    "title": "Операційна система",
+    "items": [
+      [
+        "Без ОС",
+        482
+      ],
+      [
+        "Windows 11 Home",
+        1196
+      ],
+      [
+        "Windows 11 Pro",
+        351
+      ],
+      [
+        "macOS",
+        223
+      ],
+      [
+        "Linux",
+        12
+      ]
+    ]
+  },
+  {
+    "id": "color",
+    "title": "Колір",
+    "items": [
+      [
+        "Сірий",
+        1109
+      ],
+      [
+        "Чорний",
+        803
+      ],
+      [
+        "Сріблястий",
+        412
+      ],
+      [
+        "Синій",
+        168
+      ],
+      [
+        "Білий",
+        74
+      ],
+      [
+        "Золотий",
+        31
+      ]
+    ]
+  }
+]

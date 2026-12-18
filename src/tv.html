@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Телевізори та мультимедіа — Drit</title>
+  <script>
+                                                                                                                     
+(function () {
+  var d = document.documentElement, T = [1919, 1844, 1833, 1667, 1554, 1500, 1422, 1389, 1310, 1278, 1260, 1222, 1111];
+  function update() {
+    var w = window.innerWidth, sw = window.screen.width || w, bp = '';
+    if (w > 1000) {
+      var rem = (w >= sw * 0.97 && w <= sw * 1.03) ? w / 192 : Math.min(sw / 192, w / 102);
+      d.style.fontSize = rem + 'px';
+      var D = w / rem * 10;
+      bp = 'desk';
+      for (var i = 0; i < T.length; i++) if (D <= T[i]) bp += ' le' + T[i];
+      if (D >= 1600) bp += ' ge1600';
+      if (D >= 1921) bp += ' ge1921';
+    } else {
+      d.style.fontSize = '';
+    }
+    d.setAttribute('data-bp', bp);
+  }
+  update();
+  window.addEventListener('resize', update);
+})();
+</script>
+  <link rel="icon" href="img/favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Unbounded:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/vendor/uicons-regular-rounded.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/mega-menu.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <link rel="stylesheet" href="css/listing.css">
+  <link rel="stylesheet" href="css/listing-info.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/cart-modal.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/mobile.css">
+  <link rel="stylesheet" href="css/kitchen.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <div class="topbar">
+        <div class="topbar__left">
+          <span class="topbar__lang"><span class="flag"></span>УКР</span>
+          <a href="#" class="topbar__city">Івано-Франківськ
+            <i class="fi fi-rr-marker"></i>
+          </a>
+        </div>
+        <nav class="topbar__nav">
+          <a href="#">Акції</a>
+          <a href="#">Магазини</a>
+          <a href="#">Доставка</a>
+          <a href="#">Повернення</a>
+          <a href="#">Допомога</a>
+        </nav>
+      </div>
+
+      <div class="header__main">
+        <a href="index.html" class="logo"><img src="img/DritLogoHightRes.png" alt="Drit"></a>
+
+        <button class="catalog-btn" id="catalogBtn" aria-expanded="false" aria-controls="megaMenu">
+          Каталог
+          <svg class="catalog-btn__open" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1.5" y="1.5" width="6" height="6" rx="2"/><rect x="10.5" y="1.5" width="6" height="6" rx="2"/><rect x="1.5" y="10.5" width="6" height="6" rx="2"/><rect x="10.5" y="10.5" width="6" height="6" rx="2"/></svg>
+          <svg class="catalog-btn__close" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 2l24 24M26 2 2 26"/></svg>
+        </button>
+
+        <form class="search" id="searchForm" role="search">
+          <input type="search" id="searchInput" class="search__input" aria-label="Пошук по каталогу" autocomplete="off">
+          <button type="submit" class="search__btn" aria-label="Шукати">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg>
+          </button>
+        </form>
+
+        <div class="actions">
+          <button class="icon-btn icon-btn--profile" id="profileBtn" type="button" aria-label="Профіль" aria-haspopup="dialog">
+            <svg width="31" height="34" viewBox="0 0 31 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="15.5" cy="9" r="7.5"/><path d="M2 33c0-7.5 6-13 13.5-13S29 25.5 29 33"/></svg>
+          </button>
+          <span class="actions__divider" aria-hidden="true"></span>
+          <button class="icon-btn icon-btn--compare" aria-label="Порівняння">
+            <svg width="26" height="24" viewBox="0 0 26 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 4h24"/><circle cx="13" cy="3.5" r="1.7" fill="#1b1c1f"/><path d="M6.5 5 3.5 13h6zM19.5 5l-3 8h6z"/><circle cx="6.5" cy="17" r="3.2"/><circle cx="19.5" cy="17" r="3.2"/></svg>
+          </button>
+          <a href="wishlist.html" class="icon-btn icon-btn--fav" id="favBtn" aria-label="Обране">
+            <svg width="24" height="22" viewBox="0 0 24 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 20S2 14 2 7.5A5 5 0 0 1 12 5a5 5 0 0 1 10 2.5C22 14 12 20 12 20Z"/></svg>
+            <span class="fav-count" id="favCount" hidden>0</span>
+          </a>
+          <a href="cart.html" class="cart-btn" aria-label="Кошик">
+            Кошик
+            <svg width="22" height="20" viewBox="0 0 22 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1h3l2.5 11h11L20 5H5"/><circle cx="8" cy="17" r="1.4"/><circle cx="16.5" cy="17" r="1.4"/></svg>
+            <span class="cart-btn__count" id="cartCount">1</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="mega" id="megaMenu" hidden>
+    <div class="mega__inner">
+      <ul class="mega__cats" id="megaCats"></ul>
+      <div class="mega__panel" id="megaPanel"></div>
+    </div>
+  </div>
+
+  <main class="listing">
+    <div class="container">
+      <nav class="crumbs" aria-label="Навігація">
+        <a href="tv.html">Телевізори та мультимедіа</a>
+        <a href="tv.html">Телевізори</a>
+      </nav>
+
+      <div class="listing__head">
+        <div>
+          <h1 class="listing__title">Телевізори та мультимедіа</h1>
+          <p class="listing__count">1307 товарів</p>
+        </div>
+
+        <div class="sort">
+          <svg class="sort__icon" width="20" height="24" viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V3M2 7l4-4 4 4M14 3v18M10 17l4 4 4-4"/></svg>
+          <button class="sort__btn is-active" data-sort="popular">За популярністю</button>
+          <button class="sort__btn" data-sort="asc">Від дешевих до дорогих</button>
+          <button class="sort__btn" data-sort="desc">Від дорогих до дешевих</button>
+          <div class="view">
+            <button class="view__btn is-active" data-view="big" aria-label="Великі картки">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="1" y="1" width="16" height="16" rx="2"/><path d="M9 1v16M1 9h16"/></svg>
+            </button>
+            <span class="view__sep"></span>
+            <button class="view__btn" data-view="small" aria-label="Малі картки">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="1" y="1" width="16" height="16" rx="2"/><path d="M6.3 1v16M11.7 1v16M1 6.3h16M1 11.7h16"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="listing__body">
+        <aside class="filters" id="filters" aria-label="Фільтри">
+          <div class="filters__scroll" id="filtersScroll">
+            <section class="filter">
+              <h2 class="filter__title">Ціна</h2>
+              <div class="price">
+                <label class="price__field"><span>Від</span><input type="text" inputmode="numeric" value="899" id="priceFrom"></label>
+                <span class="price__dash"></span>
+                <label class="price__field"><span>До</span><input type="text" inputmode="numeric" value="84 999" id="priceTo"></label>
+              </div>
+              <div class="range" id="priceRange" role="group" aria-label="Діапазон ціни">
+                <span class="range__line"></span>
+                <input class="range__input range__input--min" id="priceRangeMin" type="range" min="899" max="84999" step="100" value="899" aria-label="Мінімальна ціна">
+                <input class="range__input range__input--max" id="priceRangeMax" type="range" min="899" max="84999" step="100" value="84999" aria-label="Максимальна ціна">
+              </div>
+            </section>
+            <div id="filterGroups"></div>
+          </div>
+          <div class="filters__tip" id="filtersTip" role="status" hidden></div>
+        </aside>
+
+        <section class="results">
+          <ul class="products" id="products" data-catalog="tv"></ul>
+
+          <div class="pager">
+            <button class="pager__more" id="showMore">Показати більше
+              <svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M7 1v12M1 7h12"/></svg>
+            </button>
+            <nav class="pager__nav" aria-label="Сторінки">
+              <a href="#" class="pager__cell pager__cell--arrow"><svg width="19" height="14" viewBox="0 0 19 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 7H1m6-6L1 7l6 6"/></svg>Назад</a>
+              <a href="#" class="pager__cell is-current" aria-current="page">1</a>
+              <a href="#" class="pager__cell">2</a>
+              <a href="#" class="pager__cell">3</a>
+              <a href="#" class="pager__cell">4</a>
+              <a href="#" class="pager__cell">5</a>
+              <form class="pager__cell pager__goto" id="gotoForm">
+                <input type="text" inputmode="numeric" placeholder="Пошук сторінки" aria-label="Перейти на сторінку">
+                <button type="submit" aria-label="Перейти"><svg width="9" height="11" viewBox="0 0 9 11" fill="currentColor"><path d="M1 1l7 4.5L1 10z"/></svg></button>
+              </form>
+              <a href="#" class="pager__cell">33</a>
+              <a href="#" class="pager__cell pager__cell--arrow">Далі<svg width="19" height="14" viewBox="0 0 19 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h17m-6-6 6 6-6 6"/></svg></a>
+            </nav>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div class="zone">
+    <div class="zone__gap" aria-hidden="true"></div>
+
+    <section class="sec sec--tags" aria-labelledby="tagsTitle">
+      <div class="container">
+        <h2 class="sec__title" id="tagsTitle">Теги</h2>
+        <ul class="tags" id="tags">
+          <li><a href="#">Бюджетні</a></li>
+          <li><a href="#">До 15000 грн</a></li>
+          <li><a href="#">4K</a></li>
+          <li><a href="#">OLED</a></li>
+          <li><a href="#">Найкращі</a></li>
+          <li><a href="#">Для ігор</a></li>
+          <li><a href="#">Smart TV</a></li>
+          <li><a href="#">Великі</a></li>
+          <li><a href="#">Для кухні</a></li>
+          <li class="tags__extra" hidden><a href="#">QLED</a></li>
+          <li class="tags__extra" hidden><a href="#">Саундбари</a></li>
+          <li class="tags__extra" hidden><a href="#">Проєктори</a></li>
+          <li class="tags__extra" hidden><a href="#">Безрамкові</a></li>
+          <li class="tags__extra" hidden><a href="#">З Google TV</a></li>
+          <li class="tags__extra" hidden><a href="#">До 30000 грн</a></li>
+        </ul>
+        <button type="button" class="more-link" id="tagsMore">Показати всі</button>
+      </div>
+    </section>
+
+    <section class="sec sec--text" aria-labelledby="reviewsTitle">
+      <div class="container">
+        <h2 class="sec__title" id="reviewsTitle">Відгуки до товарів</h2>
+
+        <ul class="reviews">
+          <li class="review">
+            <h3 class="review__title">Відгук про Телевізор Samsung QE55Q80D 55" QLED 4K Smart TV</h3>
+            <time class="review__date">31 Жовтня 2026</time>
+            <div class="review__text is-clamped">Телевізором дуже задоволений. Яскравий екран, насичені кольори, швидкий інтерфейс. Голосове керування працює добре, всі стрімінгові застосунки є з коробки. Рекомендую.</div>
+            <button type="button" class="review__more">Читати повністю</button>
+          </li>
+          <li class="review">
+            <h3 class="review__title">Відгук про Телевізор LG OLED65C4 65" OLED 4K Smart TV</h3>
+            <time class="review__date">30 Жовтня 2026</time>
+            <div class="review__text">
+              <p>Найкраща картинка, яку бачив</p>
+              <p><b>Переваги</b></p>
+              <p>Чорний колір, контрастність</p>
+              <p><b>Недоліки</b></p>
+              <p>Поки немає</p>
+            </div>
+          </li>
+          <li class="review">
+            <h3 class="review__title">Відгук про Саундбар Samsung HW-Q600C 3.1.2 Dolby Atmos</h3>
+            <time class="review__date">30 Вересня 2026</time>
+            <div class="review__text is-clamped">Звук вдома став зовсім іншим: чіткі діалоги, об'ємні ефекти у фільмах. Підключення до телевізора заняло хвилину, керування зручне. Рекомендую.</div>
+            <button type="button" class="review__more">Читати повністю</button>
+          </li>
+          <li class="review">
+            <h3 class="review__title">Відгук про Колонка портативна JBL Charge 5</h3>
+            <time class="review__date">22 Вересня 2026</time>
+            <div class="review__text is-clamped">Дуже гучна й надійна колонка. Брав на відпочинок, не боїться бризок, заряду вистачає на цілий день. Бас приємний. Загалом рекомендую.</div>
+            <button type="button" class="review__more">Читати повністю</button>
+          </li>
+          <li class="review">
+            <h3 class="review__title">Відгук про Навушники бездротові Sony WH-1000XM5</h3>
+            <time class="review__date">31 Липня 2026</time>
+            <div class="review__text">Навушниками задоволені. Шумозаглушення працює чудово.</div>
+          </li>
+        </ul>
+
+        <div class="seo" id="seo">
+          <div class="seo__body" id="seoBody">
+            <h2 class="sec__title">Телевізори та мультимедіа — кіно й музика вдома</h2>
+            <p>Телевізор давно став центром домашніх розваг: на ньому дивляться фільми, серіали, спорт і грають в ігри. Разом із саундбарами, проєкторами, колонками та медіаплеєрами він перетворює вітальню на справжній кінотеатр. Асортимент великий, тому важливо розуміти, на які характеристики звертати увагу.</p>
+            <h3 class="sec__title">Популярні виробники телевізорів і мультимедіа</h3>
+            <p>Серед найбільш затребуваних брендів — Samsung, LG, Sony, Xiaomi, Philips та TCL. Кожен виробник пропонує власні лінійки: від доступних моделей для кухні чи спальні до преміальних OLED-телевізорів і систем об'ємного звуку.</p>
+            <h3 class="sec__title">На що звернути увагу при виборі</h3>
+            <p>Діагональ підбирають під відстань перегляду та розмір кімнати. Тип матриці (LED, QLED, OLED) впливає на яскравість і контрастність, а роздільна здатність 4K — на чіткість зображення. Також важливі платформа Smart TV, кількість портів HDMI та якість вбудованого звуку.</p>
+          </div>
+          <button type="button" class="more-link more-link--chev" id="seoMore" aria-expanded="false">Читати повністю
+            <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="m1 1.5 5 5 5-5"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--prices" aria-labelledby="pricesTitle">
+      <div class="container">
+        <h2 class="sec__title" id="pricesTitle">Телевізори та мультимедіа: ціни в Drit (актуально на грудень 2026 р.)</h2>
+        <table class="ptable">
+          <thead><tr><th scope="col">Телевізори та мультимедіа</th><th scope="col">Ціна</th></tr></thead>
+          <tbody>
+            <tr><td>Кронштейн для телевізора Kivi KT-2600 32-55"</td><td>899 ₴</td></tr>
+            <tr><td>Колонка портативна JBL Charge 5</td><td>6 499 ₴</td></tr>
+            <tr><td>Телевізор Xiaomi TV A Pro 43" LED 4K Google TV</td><td>13 999 ₴</td></tr>
+            <tr><td>Телевізор Samsung QE55Q80D 55" QLED 4K Smart TV</td><td>34 999 ₴</td></tr>
+            <tr><td>Телевізор LG OLED65C4 65" OLED 4K Smart TV</td><td>84 999 ₴</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="app-banner app-banner--image" aria-label="Мобільний додаток">
+      <img class="app-banner__full" src="/img/banner/app-banner.webp" alt="Скануй QR code та встановлюй додаток. Доступно для завантаження в App Store та Google Play" width="3840" height="279">
+      <a href="#" class="app-banner__hit app-banner__hit--ios" aria-label="Завантажити в App Store"></a>
+      <a href="#" class="app-banner__hit app-banner__hit--gp" aria-label="Завантажити в Google Play"></a>
+    </section>
+
+    <section class="benefits" aria-label="Переваги">
+      <div class="container">
+        <div class="benefit">
+          <h3 class="benefit__title">
+            <svg width="32" height="26" viewBox="0 0 32 26" fill="currentColor" aria-hidden="true"><path d="M2 3a2 2 0 0 1 2-2h15a2 2 0 0 1 2 2v3h5.2c.7 0 1.3.3 1.7.8l3 4c.2.3.4.7.4 1.1V19a2 2 0 0 1-2 2h-1.2a4 4 0 0 1-7.6 0H11.8a4 4 0 0 1-7.6 0H4a2 2 0 0 1-2-2zm19 6v5h8.5l-.1-.4-2.5-3.6a1 1 0 0 0-.8-.4zM8 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm16 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg>
+            Доставка
+          </h3>
+          <p class="benefit__text">Самовивіз із магазину "Comfy", доставка за адресою<br>або у відділення"Нова Пошта", "Укрпошта" і "Meest"</p>
+        </div>
+        <div class="benefit">
+          <h3 class="benefit__title">
+            <svg width="30" height="32" viewBox="0 0 30 32" fill="none" aria-hidden="true"><path d="M15 1 2 5.5V15c0 8 5.5 13.5 13 16 7.5-2.5 13-8 13-16V5.5z" fill="currentColor"/><path d="m9.5 15.5 4 4 7.5-8" stroke="#e4e7e1" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Доставка
+          </h3>
+          <p class="benefit__text">Сертифікована техніка з офіційною гарантією від<br>виробника.</p>
+        </div>
+        <div class="benefit">
+          <h3 class="benefit__title">
+            <svg width="30" height="26" viewBox="0 0 30 26" fill="currentColor" aria-hidden="true"><path d="M3 2h20a3 3 0 0 1 3 3v1.5H5.5a1 1 0 0 0 0 2H27a2 2 0 0 1 2 2V21a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3zm19.5 12.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg>
+            Оплата
+          </h3>
+          <p class="benefit__text">Оплатити покупку можливо готівкою, картою чи<br>безготівковим розрахунком.</p>
+        </div>
+        <div class="benefit">
+          <h3 class="benefit__title">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 14a10 10 0 1 1-3.2-7.3"/><path d="M22 2v6h-6"/></svg>
+            Повернення
+          </h3>
+          <p class="benefit__text">Повернення товару відбувається протягом 14 днів<br>після покупки, у відповідності з діючим законом.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <div class="container footer__cols">
+          <div class="footer__col footer__col--news">
+            <form class="news" id="newsForm">
+              <h3 class="news__title">Підписуйтесь на знижки!</h3>
+              <p class="news__sub">Не турбуйтесь, ми не спамимо)</p>
+              <input class="news__input" type="email" placeholder="email@email.com" aria-label="Ваш email" autocomplete="email">
+              <button class="news__btn" type="submit">Відправити</button>
+              <img class="news__img" src="/img/footer/sale-plugs.jpg" alt="Знижки" width="1200" height="891">
+            </form>
+          </div>
+
+          <nav class="footer__col" aria-label="Drit">
+            <h3 class="footer__h">Drit</h3>
+            <ul class="footer__list">
+              <li><a href="#">Про компанію</a></li>
+              <li><a href="#">Магазини</a></li>
+              <li><a href="#">Контакти</a></li>
+              <li><a href="#">Прес-центр</a></li>
+              <li><a href="#">Робота в Drit</a></li>
+              <li><a href="#">Безпека та застереження</a></li>
+              <li><a href="#">Тендер</a></li>
+              <li><a href="#">Партнерам</a></li>
+              <li><a href="#">Каталог товарів</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer__col" aria-label="Послуги і сервіси">
+            <h3 class="footer__h">Послуги і сервіси</h3>
+            <ul class="footer__list">
+              <li><a href="#">Бонусна програма</a></li>
+              <li><a href="#">Подарункові карти</a></li>
+              <li><a href="#">Сервіси, підписки та софт</a></li>
+              <li><a href="#">Кредит і оплата частинами</a></li>
+              <li><a href="#">Trade in</a></li>
+              <li><a href="#">Сервісні договори</a></li>
+              <li><a href="#">Безготівковий рахунок</a></li>
+              <li><a href="#">Оплата</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer__col" aria-label="Допомога покупцеві">
+            <h3 class="footer__h">Допомога покупцеві</h3>
+            <ul class="footer__list">
+              <li><a href="#">Центр допомоги клієнтам</a></li>
+              <li><a href="#">Знайти замовлення</a></li>
+              <li><a href="#">Умови доставки</a></li>
+              <li><a href="#">Обмін і повернення товару</a></li>
+              <li><a href="#">Гарантія</a></li>
+              <li><a href="#">Правила користування сайтом</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer__col footer__col--contacts">
+            <h3 class="footer__h">Консультація</h3>
+            <a href="tel:0800300704" class="phone">0-800-300-704</a>
+            <a href="tel:0800501432" class="phone">0-800-501-432</a>
+            <p class="work">Безкоштовно по Україні<br>9:00-21:00 Пн-Нд</p>
+            <a href="mailto:info@drit.ua" class="mail">
+              <svg width="14" height="11" viewBox="0 0 14 11" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round" aria-hidden="true"><rect x=".6" y=".6" width="12.8" height="9.8" rx="1.6"/><path d="m1 1.5 6 4.5 6-4.5"/></svg>
+              info@drit.ua
+            </a>
+            <ul class="soc">
+              <li><a href="#">
+                <svg width="25" height="25" viewBox="0 0 25 25" fill="none" aria-hidden="true"><circle cx="12.5" cy="12.5" r="11" stroke="#75d322" stroke-width="2"/><path d="M9.6 9.8a3 3 0 1 1 4.2 2.7c-.8.4-1.3 1-1.3 1.9" stroke="#75d322" stroke-width="2" stroke-linecap="round"/><circle cx="12.5" cy="17.8" r="1.2" fill="#75d322"/></svg>
+                Центр допомоги</a></li>
+              <li><a href="#">
+                <svg width="25" height="25" viewBox="0 0 25 25" aria-hidden="true"><circle cx="12.5" cy="12.5" r="12.5" fill="#2aabee"/><path d="m5.5 12.4 11.6-4.6c.5-.2 1 .1.8.9l-2 9.3c-.1.7-.6.9-1.1.5l-3-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5c.2-.2 0-.3-.4-.1l-6.9 4.3-3-1c-.6-.2-.6-.6.2-.9z" fill="#fff"/></svg>
+                Telegram</a></li>
+              <li><a href="#">
+                <svg width="25" height="25" viewBox="0 0 25 25" aria-hidden="true"><defs><linearGradient id="igG" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fdc468"/><stop offset=".35" stop-color="#df4996"/><stop offset=".7" stop-color="#cd486b"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect width="25" height="25" rx="7" fill="url(#igG)"/><rect x="5" y="5" width="15" height="15" rx="4.5" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12.5" cy="12.5" r="3.6" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="17" cy="8" r="1" fill="#fff"/></svg>
+                Instagram</a></li>
+              <li><a href="#">
+                <svg width="25" height="25" viewBox="0 0 25 25" aria-hidden="true"><circle cx="12.5" cy="12.5" r="12.5" fill="#0a7cff"/><path d="M12.5 5C8.4 5 5.3 8 5.3 11.9c0 2.1.9 3.9 2.4 5.1v2.9l2.7-1.5c.7.2 1.4.3 2.1.3 4.1 0 7.2-3 7.2-6.9S16.6 5 12.5 5zm.7 9.3-1.8-1.9-3.5 1.9 3.8-4 1.8 1.9 3.5-1.9z" fill="#fff"/></svg>
+                Messenger</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="cats">
+        <div class="container cats__in">
+          <span class="cats__label">Категорії:</span>
+          <div class="cats__rows">
+            <ul class="cats__list">
+              <li><a href="phones.html">Смартфони</a></li><li><a href="phones.html">iphone 18 pro max</a></li><li><a href="phones.html">iphone 18 pro</a></li><li><a href="phones.html">iphone 17</a></li><li><a href="phones.html">iphone 17 air</a></li><li><a href="phones.html">iphone 17 pro</a></li><li><a href="phones.html">iphone 17 pro max</a></li><li><a href="phones.html">iphone 16</a></li><li><a href="phones.html">iphone 16 plus</a></li><li><a href="phones.html">iphone 16 pro</a></li><li><a href="phones.html">iphone 16 pro max</a></li>
+            </ul>
+            <ul class="cats__list">
+              <li><a href="phones.html">Samsung S26</a></li><li><a href="phones.html">Samsung S26+</a></li><li><a href="phones.html">Samsung S26 Ultra</a></li><li><a href="phones.html">Samsung S25</a></li><li><a href="phones.html">Samsung S25 Ultra</a></li><li><a href="tv.html">Телевізори</a></li><li><a href="laptops.html">Ноутбуки</a></li><li><a href="kitchen.html">Холодильники</a></li><li><a href="kitchen.html">Мікрохвильовки</a></li><li><a href="energy.html">Зарядні станції</a></li><li><a href="household.html">Пральні машини</a></li>
+            </ul>
+            <ul class="cats__list">
+              <li><a href="household.html">Бойлери</a></li><li><a href="kitchen.html">Чайники</a></li><li><a href="kitchen.html">Тостери</a></li><li><a href="household.html">Пилососи</a></li><li><a href="household.html">Ручні пилососи</a></li><li><a href="gadgets.html">Смарт-годинники</a></li><li><a href="gaming.html">Ігрові консолі</a></li><li><a href="audio.html">Навушники</a></li><li><a href="phones.html">Планшети</a></li><li><a href="#">LEGO</a></li><li><a href="household.html">Праски</a></li><li><a href="kitchen.html">Блендери</a></li><li><a href="gaming.html">Монітори</a></li><li><a href="beauty.html">Фени</a></li>
+            </ul>
+            <ul class="cats__list">
+              <li><a href="household.html">Вентилятори</a></li><li><a href="household.html">Кондиціонери</a></li><li><a href="kitchen.html">Аерогриль</a></li><li><a href="kitchen.html">Кавомашини</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="copy">
+        <div class="container copy__in">
+          <p class="copy__text">© Всі права захищені ТОВ «ДРІТ ТРЕЙД», 2015-2026</p>
+          <ul class="pay" aria-label="Способи оплати">
+            <li class="pay__badge" aria-label="Visa"><svg width="44" height="15" viewBox="0 0 44 15" aria-hidden="true"><text x="22" y="13" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="800" font-style="italic" font-size="17" fill="#1a2b85">VISA</text></svg></li>
+            <li class="pay__badge" aria-label="Mastercard"><svg width="34" height="22" viewBox="0 0 34 22" aria-hidden="true"><circle cx="11" cy="11" r="10.5" fill="#eb001b"/><circle cx="23" cy="11" r="10.5" fill="#f79e1b"/><path d="M17 3.1a10.5 10.5 0 0 1 0 15.8 10.5 10.5 0 0 1 0-15.8z" fill="#ff5f00"/></svg></li>
+          </ul>
+          <ul class="social" aria-label="Соцмережі">
+            <li><a href="#" aria-label="Instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+            <li><a href="#" aria-label="YouTube"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M22.5 7.2a2.7 2.7 0 0 0-1.9-1.9C19 4.8 12 4.8 12 4.8s-7 0-8.6.5A2.7 2.7 0 0 0 1.5 7.2C1 8.8 1 12 1 12s0 3.2.5 4.8a2.7 2.7 0 0 0 1.9 1.9c1.6.5 8.6.5 8.6.5s7 0 8.6-.5a2.7 2.7 0 0 0 1.9-1.9c.5-1.6.5-4.8.5-4.8s0-3.2-.5-4.8zM9.8 15.1V8.9l5.7 3.1z"/></svg></a></li>
+            <li><a href="#" aria-label="Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.8v8.4A12 12 0 0 0 24 12z"/></svg></a></li>
+            <li><a href="#" aria-label="Telegram"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm5.6 8.2-1.9 8.9c-.1.6-.5.8-1 .5l-2.9-2.1-1.4 1.3c-.2.2-.3.3-.6.3l.2-3 5.5-5c.2-.2 0-.3-.3-.1l-6.8 4.3-2.9-.9c-.6-.2-.6-.6.1-.9l11.4-4.4c.5-.2 1 .1.8 1.1z"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="js/mega-menu.js"></script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/search-typing.js"></script>
+  <script type="module" src="js/scrollbar.js"></script>
+  <script type="module" src="js/auth.js"></script>
+  <script type="module" src="js/tv.js"></script>
+  <script type="module" src="js/tv-filters.js"></script>
+  <script type="module" src="js/listing-info.js"></script>
+  <script type="module" src="js/cart-modal.js"></script>
+  <script type="module" src="js/layout.js"></script>
+  <script type="module" src="js/mobile.js"></script>
+</body>
+</html>

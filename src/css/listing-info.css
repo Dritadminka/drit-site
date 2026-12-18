@@ -1,0 +1,88 @@
+                                                                
+.ph {
+  display: grid; place-items: center; text-align: center;
+  background: #c9ccc6; color: #8a8d87; font-size: 1.2rem; line-height: 1.5rem; letter-spacing: 0;
+}
+
+.zone { background: var(--card); }
+.zone__gap { height: 3.3rem; }
+
+.sec { border-top: .1rem solid #a2a2a2; }
+.sec__title { margin: 0; font-size: 2.4rem; line-height: 2.9rem; font-weight: 500; letter-spacing: 0; color: var(--dark); }
+
+.more-link {
+  display: inline-flex; align-items: center; gap: .6rem;
+  font-size: 1.4rem; line-height: 1.7rem; text-transform: uppercase; color: var(--lime); letter-spacing: 0;
+}
+.more-link:hover { color: var(--green); }
+.more-link--chev svg { transition: transform .2s; }
+.more-link--chev[aria-expanded="true"] svg { transform: rotate(180deg); }
+
+          
+.sec--tags { padding: 3.4rem 0 3.3rem; }
+.tags { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+.tags li[hidden] { display: none; }
+.tags li.tags__extra:not([hidden]) { animation: expand-fade .3s ease both; }
+.tags a {
+  display: flex; align-items: center; height: 2.2rem; padding: 0 1.35rem;
+  border: .1rem solid #dcdddb; border-radius: 1.1rem; background: var(--bg);
+  font-size: 1.2rem; line-height: 1; color: var(--dark); white-space: nowrap;
+}
+.tags a:hover { border-color: var(--lime); }
+.sec--tags .more-link { margin-top: 2.1rem; }
+
+                   
+.sec--text { padding: 3.4rem 0 3.2rem; }
+.reviews { display: grid; grid-template-columns: repeat(5, 32.5rem); column-gap: 4.3rem; align-items: start; margin-top: 2rem; }
+.review {
+  min-height: 23.3rem; padding: 1.3rem 1.5rem 1.5rem;
+  background: var(--bg); border: .1rem solid #d3d6d0; border-radius: .6rem;
+}
+.review__title { margin: 0; font-size: 1.55rem; line-height: 2rem; font-weight: 500; letter-spacing: 0; color: var(--dark); }
+.review__date { display: block; margin-top: .6rem; font-size: 1.1rem; line-height: 1.4rem; color: #a9aca7; }
+.review__text { margin-top: 1rem; font-size: 1.2rem; line-height: 1.42rem; color: var(--dark); }
+.review__text p { margin: 0; }
+.review__text b { font-weight: 600; }
+.review__text.is-clamped {
+  max-height: 7.1rem; overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 4.4rem, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0, #000 4.4rem, transparent 100%);
+}
+.review__more { display: block; margin-top: 1.75rem; font-size: 1.1rem; line-height: 1.4rem; color: var(--lime); }
+.review__more:hover { color: var(--green); }
+
+.seo { margin-top: 3.5rem; }
+.seo__body { max-width: 77rem; }
+.seo__body p { margin: 2.74rem 0 0; font-size: 1.5rem; line-height: 1.8rem; color: var(--dark); }
+.seo__body h3 { margin-top: 1.86rem; }
+.seo__body h3 + p { margin-top: 1.4rem; }
+.seo:not(.is-open) .seo__body {
+  max-height: 20.2rem; overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 4.4rem), transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 4.4rem), transparent 100%);
+}
+.seo .more-link { margin-top: 2.8rem; transition: margin-top .3s cubic-bezier(.4, 0, .2, 1); }
+.seo.is-open .more-link { margin-top: 2.4rem; }
+
+                 
+.sec--prices { padding: 3.2rem 0 3.5rem; }
+.ptable {
+  width: 100%; margin-top: 1.9rem; border-collapse: separate; border-spacing: 0;
+  border: .1rem solid #a2a2a2; background: var(--bg);
+}
+.ptable th, .ptable td { padding: 0 1.4rem; text-align: left; font-size: 1.4rem; line-height: 1.7rem; color: var(--dark); border-bottom: .1rem solid #acadac; }
+.ptable tr:last-child td { border-bottom: 0; }
+.ptable th { height: 4.4rem; font-weight: 600; }
+.ptable td { height: 3.6rem; font-weight: 400; }
+.ptable th + th, .ptable td + td { width: 23.4rem; padding: 0; text-align: center; border-left: .1rem solid #b6b7b5; }
+.ptable td + td { font-size: 1.6rem; font-weight: 600; }
+.ptable th + th { font-weight: 500; }
+.ptable td:first-child { font-size: 1.4rem; }
+
+@media (max-width: 1000px) {
+  .reviews { grid-template-columns: 1fr; row-gap: 2rem; }
+  .ptable th + th, .ptable td + td { width: 12rem; }
+}
+
+@keyframes expand-fade { from { opacity: 0; transform: translateY(-.4rem); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .tags li.tags__extra:not([hidden]) { animation: none; } .seo .more-link { transition: none; } }

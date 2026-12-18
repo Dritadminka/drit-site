@@ -1,0 +1,156 @@
+[
+  {
+    "n": "Ноутбук Acer Aspire Lite AL15-53P (NX...",
+    "img": "01-acer-aspire-lite-al15-53p",
+    "old": 29999,
+    "price": 23999,
+    "bonus": 239,
+    "rating": [
+      "4.8/5",
+      34
+    ]
+  },
+  {
+    "n": "Ноутбук ігровий Lenovo LOQ Essential...",
+    "img": "02-lenovo-loq-essential",
+    "price": 86999,
+    "bonus": 400,
+    "rating": [
+      "5/5",
+      3
+    ]
+  },
+  {
+    "n": "Ноутбук Asus Vivobook Go 15 E1504FA...",
+    "img": "03-asus-vivobook-go-15",
+    "old": 38499,
+    "price": 26999,
+    "bonus": 135,
+    "specs": [
+      "15,6\"",
+      "Ryzen 5 40",
+      "8 ГБ",
+      "512 ГБ",
+      "Radeon Graphics"
+    ]
+  },
+  {
+    "n": "Ноутбук ігровий Acer Nitro V 15 ANV15...",
+    "img": "04-acer-nitro-v-15",
+    "old": 54999,
+    "price": 48999,
+    "bonus": 245,
+    "rating": [
+      "4.9/5",
+      193
+    ]
+  },
+  {
+    "n": "Ноутбук Apple MacBook Neo 13\" A18 P...",
+    "img": "05-apple-macbook-neo-13",
+    "old": 45999,
+    "price": 40999,
+    "bonus": 205,
+    "rating": [
+      "4.3/5",
+      13
+    ],
+    "dots": [
+      "#f2b8c0",
+      "#d4d4d4",
+      "#7fb2e6"
+    ]
+  },
+  {
+    "n": "Ноутбук ASUS Vivobook 15 X1504MA-...",
+    "img": "06-asus-vivobook-15",
+    "old": 39999,
+    "price": 33499,
+    "bonus": 176,
+    "rating": [
+      "5/5",
+      4
+    ]
+  },
+  {
+    "n": "Ноутбук HP OmniBook 3 Laptop 16-by...",
+    "img": "07-hp-omnibook-3-16",
+    "old": 32799,
+    "price": 23999,
+    "bonus": 120
+  },
+  {
+    "n": "Ноутбук ігровий MSI Thin 15 B13VE (B1...",
+    "img": "08-msi-thin-15",
+    "old": 54999,
+    "price": 49999,
+    "bonus": 250,
+    "rating": [
+      "3.6/5",
+      10
+    ]
+  },
+  {
+    "n": "Ноутбук MSI Modern 16S AI+ G3MG (9...",
+    "img": "09-msi-modern-16s",
+    "price": 54999,
+    "bonus": 274
+  },
+  {
+    "n": "Ноутбук Lenovo Legion 7 16AGP11 (83...",
+    "img": "10-lenovo-legion-7",
+    "price": 109999,
+    "bonus": 550
+  },
+  {
+    "n": "Ноутбук Apple MacBook Air 13.6\" M5 1...",
+    "img": "11-apple-macbook-air-13",
+    "old": 108999,
+    "price": 98499,
+    "bonus": 500
+  },
+  {
+    "n": "Ноутбук Lenovo IdeaPad Pro 5 16IAH10...",
+    "img": "12-lenovo-ideapad-pro-5",
+    "price": 49999,
+    "bonus": 250
+  },
+  {
+    "n": "Ноутбук Apple MacBook Pro 16' M5 Pro...",
+    "img": "13-apple-macbook-pro-16",
+    "old": 208999,
+    "price": 189399,
+    "bonus": 1894,
+    "dots": [
+      "#d4d4d4"
+    ]
+  },
+  {
+    "n": "Ноутбук ігровий Lenovo LOQ Essential...",
+    "img": "14-lenovo-loq-essential",
+    "old": 54999,
+    "price": 47999,
+    "bonus": 480,
+    "rating": [
+      "5/5",
+      3
+    ]
+  },
+  {
+    "n": "Ігровий ноутбук ASUS TUF Gaming F1...",
+    "img": "15-asus-tuf-gaming",
+    "price": 88999,
+    "bonus": 405
+  },
+  {
+    "n": "Ноутбук DREAM MACHINES RG5050-1...",
+    "img": "16-dream-machines-rg5050",
+    "old": 75999,
+    "price": 69999,
+    "bonus": 250,
+    "rating": [
+      "5/5",
+      1
+    ]
+  }
+]
